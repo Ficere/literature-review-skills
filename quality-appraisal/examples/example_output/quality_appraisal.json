@@ -1,0 +1,317 @@
+{
+  "generated_at": "2026-12-18T23:53:42Z",
+  "case_id": "SELF-QA-01",
+  "research_question": "In adults with type 2 diabetes, does a daily 30-minute walking programme lower HbA1c at 12 weeks compared with usual care?",
+  "rubric_version": "quality-appraisal-v1",
+  "summary": {
+    "generated_at": "2026-12-18T23:53:42Z",
+    "case_id": "SELF-QA-01",
+    "research_question": "In adults with type 2 diabetes, does a daily 30-minute walking programme lower HbA1c at 12 weeks compared with usual care?",
+    "n_documents": 2,
+    "overall_risk_counts": {
+      "some_concerns": 1,
+      "unclear": 1
+    },
+    "scope_counts": {
+      "full_text": 1,
+      "abstract_only": 1
+    },
+    "study_type_counts": {
+      "rct": 1,
+      "cohort": 1
+    },
+    "confidence_counts": {
+      "high": 1,
+      "low": 1
+    },
+    "synthesis_eligible": 1,
+    "evidence_counts": {
+      "verbatim": 12,
+      "verified_absence": 3
+    },
+    "warnings": [
+      "D2: abstract_only — conduct domains cannot be low; confidence low"
+    ],
+    "errors": [],
+    "input_state_hints": [],
+    "limitations": [
+      "合成示例仅用于自检；不代表任何正式案例结果。",
+      "欧洲 PMC 快照为部分导入，可能漏记录；D2 仅有摘要。"
+    ],
+    "rubric_version": "quality-appraisal-v1"
+  },
+  "documents": [
+    {
+      "doc": "D1",
+      "label": "syn-rct-01",
+      "title": "Walking for 30 minutes daily in adults with type 2 diabetes: a randomised trial (synthetic example)",
+      "study_type_raw": "rct",
+      "study_type": "rct",
+      "scope": "full_text",
+      "domains": {
+        "design_conduct": {
+          "judgment": "some_concerns",
+          "rationale": "随机序列与分配隐藏有报告（E01/E08），但参与者与结局评估者未设盲（E02），设计执行存在偏倚风险。",
+          "evidence": [
+            "E01",
+            "E02",
+            "E08"
+          ]
+        },
+        "sample_sampling": {
+          "judgment": "some_concerns",
+          "rationale": "单中心便利抽样，且未做正式样本量/功效估算（E03；E04 全文检索确认未报告）。",
+          "evidence": [
+            "E03",
+            "E04"
+          ]
+        },
+        "measurement_outcomes": {
+          "judgment": "some_concerns",
+          "rationale": "HbA1c 由中心实验室测量（E05），但结局评估者未设盲（E02）。",
+          "evidence": [
+            "E05",
+            "E02"
+          ]
+        },
+        "statistical_reporting": {
+          "judgment": "some_concerns",
+          "rationale": "排除 11% 退出者并用完整病例分析（E06），5 个次要结局未做多重性校正（E07）。",
+          "evidence": [
+            "E06",
+            "E07"
+          ]
+        }
+      },
+      "type_checkpoints": [
+        {
+          "id": "RCT-1",
+          "name": "random sequence generation",
+          "judgment": "low_concern",
+          "rationale": "计算机生成随机序列且有报告。",
+          "evidence": [
+            "E08"
+          ]
+        },
+        {
+          "id": "RCT-2",
+          "name": "allocation concealment",
+          "judgment": "low_concern",
+          "rationale": "顺序编号不透明信封隐藏分配。",
+          "evidence": [
+            "E08"
+          ]
+        },
+        {
+          "id": "RCT-3",
+          "name": "blinding",
+          "judgment": "some_concerns",
+          "rationale": "参与者与结局评估者未设盲。",
+          "evidence": [
+            "E02"
+          ]
+        },
+        {
+          "id": "RCT-4",
+          "name": "sample size justification",
+          "judgment": "some_concerns",
+          "rationale": "未报告样本量/功效估算（全文检索确认未报告）。",
+          "evidence": [
+            "E04"
+          ]
+        }
+      ],
+      "reporting": [
+        {
+          "item": "CONSORT randomization",
+          "status": "reported",
+          "evidence": [
+            "E08"
+          ],
+          "note": ""
+        },
+        {
+          "item": "CONSORT sample size",
+          "status": "not_reported",
+          "evidence": [
+            "E13"
+          ],
+          "note": "未找到功效/样本量估算"
+        },
+        {
+          "item": "CONSORT trial registration",
+          "status": "not_reported",
+          "evidence": [
+            "E12"
+          ],
+          "note": ""
+        },
+        {
+          "item": "ethics approval",
+          "status": "reported",
+          "evidence": [
+            "E09"
+          ],
+          "note": ""
+        },
+        {
+          "item": "informed consent",
+          "status": "reported",
+          "evidence": [
+            "E09"
+          ],
+          "note": ""
+        },
+        {
+          "item": "conflict of interest",
+          "status": "reported",
+          "evidence": [
+            "E10"
+          ],
+          "note": ""
+        },
+        {
+          "item": "data availability",
+          "status": "reported",
+          "evidence": [
+            "E11"
+          ],
+          "note": ""
+        }
+      ],
+      "grade": {
+        "overall_risk": "some_concerns",
+        "confidence": "high",
+        "evidence_coverage": 1.0,
+        "reporting_completeness": 0.714,
+        "core_domain_judgments": {
+          "design_conduct": "some_concerns",
+          "sample_sampling": "some_concerns",
+          "measurement_outcomes": "some_concerns",
+          "statistical_reporting": "some_concerns"
+        },
+        "high_risk_drivers": [],
+        "some_concern_drivers": [
+          "core:design_conduct",
+          "core:sample_sampling",
+          "core:measurement_outcomes",
+          "core:statistical_reporting",
+          "checkpoint:RCT-3",
+          "checkpoint:RCT-4"
+        ],
+        "unclear_drivers": [],
+        "threshold_rule": "any high -> high; else any some -> some_concerns; else any unclear/NA -> unclear; else low",
+        "applicable_core_domains": 4,
+        "synthesis_eligible": true
+      },
+      "notes": "合成示例 RCT。",
+      "limitations": []
+    },
+    {
+      "doc": "D2",
+      "label": "syn-cohort-02",
+      "title": "Daily walking and HbA1c in a retrospective cohort (synthetic example, abstract only)",
+      "study_type_raw": "cohort",
+      "study_type": "cohort",
+      "scope": "abstract_only",
+      "domains": {
+        "design_conduct": {
+          "judgment": "unclear",
+          "rationale": "仅有摘要，无法评价混杂控制、时间顺序等设计执行细节。",
+          "evidence": [
+            "E01"
+          ]
+        },
+        "sample_sampling": {
+          "judgment": "unclear",
+          "rationale": "仅有摘要，抽样框架、样本量依据和选择偏倚不可评。",
+          "evidence": []
+        },
+        "measurement_outcomes": {
+          "judgment": "unclear",
+          "rationale": "仅有摘要，结局测量方式未报告，不可评。",
+          "evidence": []
+        },
+        "statistical_reporting": {
+          "judgment": "unclear",
+          "rationale": "摘要只给出均值差与 p 值（E02），无效应量不确定区间与模型信息，不可评。",
+          "evidence": [
+            "E02"
+          ]
+        }
+      },
+      "type_checkpoints": [],
+      "reporting": [],
+      "grade": {
+        "overall_risk": "unclear",
+        "confidence": "low",
+        "evidence_coverage": 0.5,
+        "reporting_completeness": null,
+        "core_domain_judgments": {
+          "design_conduct": "unclear",
+          "sample_sampling": "unclear",
+          "measurement_outcomes": "unclear",
+          "statistical_reporting": "unclear"
+        },
+        "high_risk_drivers": [],
+        "some_concern_drivers": [],
+        "unclear_drivers": [
+          "core:design_conduct",
+          "core:sample_sampling",
+          "core:measurement_outcomes",
+          "core:statistical_reporting"
+        ],
+        "threshold_rule": "any high -> high; else any some -> some_concerns; else any unclear/NA -> unclear; else low",
+        "applicable_core_domains": 4,
+        "synthesis_eligible": false
+      },
+      "notes": "合成示例，仅摘要。",
+      "limitations": [
+        "仅有摘要，不能评价研究执行偏倚风险。"
+      ]
+    }
+  ],
+  "evidence_counts": {
+    "verbatim": 12,
+    "verified_absence": 3
+  },
+  "limitations": [
+    "合成示例仅用于自检；不代表任何正式案例结果。",
+    "欧洲 PMC 快照为部分导入，可能漏记录；D2 仅有摘要。"
+  ],
+  "sources": [
+    {
+      "id": "D1",
+      "path": "case.json#$.documents[0]",
+      "role": "inline",
+      "chars": 1653,
+      "sha256": "51c198265c34bec9be941e06ff2d7dead602c5627e639bcb9fe905dfa0e88eac",
+      "duplicate_of": null
+    },
+    {
+      "id": "D2",
+      "path": "case.json#$.documents[1]",
+      "role": "inline",
+      "chars": 457,
+      "sha256": "035dde65fc7cc36a42a5954e746002de48c9c0514611746536b59d4808609355",
+      "duplicate_of": null
+    }
+  ],
+  "method": {
+    "appraisal_dimensions": [
+      "design_conduct",
+      "sample_sampling",
+      "measurement_outcomes",
+      "statistical_reporting"
+    ],
+    "judgment_scale": [
+      "low_concern",
+      "some_concerns",
+      "high_concern",
+      "unclear",
+      "not_applicable"
+    ],
+    "grade_rule": "any high -> high; else any some -> some_concerns; else any unclear/NA -> unclear; else low",
+    "abstract_only_rule": "low_concern forbidden; overall capped to unclear when low"
+  }
+}

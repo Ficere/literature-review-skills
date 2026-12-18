@@ -1,0 +1,9 @@
+{
+  "case_id": "<CASE_ID>",
+  "review_status": "not_human_reviewed",
+  "reviewer": "single agent run (no independent second reviewer)",
+  "entries": [],
+  "open_disagreements": [],
+  "rule_updates": [],
+  "limitations": ["No independent human/second-reviewer check in this run; review workflow defined but not exercised."]
+}

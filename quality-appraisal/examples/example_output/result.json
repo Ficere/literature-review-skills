@@ -1,0 +1,87 @@
+{
+  "case_id": "SELF-QA-01",
+  "status": "partial",
+  "skill": "literature-quality-appraisal",
+  "skill_version": "1.0.0",
+  "output_files": {
+    "quality_appraisal": "quality_appraisal.json",
+    "evidence": "evidence.json",
+    "retrieval_trace": "retrieval_trace.json",
+    "review_log": "review_log.json",
+    "report": "appraisal_report.md"
+  },
+  "summary": {
+    "n_documents": 2,
+    "overall_risk_counts": {
+      "some_concerns": 1,
+      "unclear": 1
+    },
+    "scope_counts": {
+      "full_text": 1,
+      "abstract_only": 1
+    },
+    "confidence_counts": {
+      "high": 1,
+      "low": 1
+    },
+    "evidence_counts": {
+      "verbatim": 12,
+      "verified_absence": 3
+    },
+    "candidate_count": 3,
+    "duplicate_groups": 1,
+    "gaps": 2
+  },
+  "sources": [
+    {
+      "id": "D1",
+      "path": "case.json#$.documents[0]",
+      "role": "inline",
+      "chars": 1653,
+      "sha256": "51c198265c34bec9be941e06ff2d7dead602c5627e639bcb9fe905dfa0e88eac",
+      "duplicate_of": null
+    },
+    {
+      "id": "D2",
+      "path": "case.json#$.documents[1]",
+      "role": "inline",
+      "chars": 457,
+      "sha256": "035dde65fc7cc36a42a5954e746002de48c9c0514611746536b59d4808609355",
+      "duplicate_of": null
+    }
+  ],
+  "uncertainty": [
+    "合成示例仅用于自检；不代表任何正式案例结果。",
+    "欧洲 PMC 快照为部分导入，可能漏记录；D2 仅有摘要。",
+    "Organizer-local snapshots only; no live remote coverage or full bibliographic verification",
+    "Partial import and an abstract-only record: see gaps; not a complete evidence synthesis",
+    "Synthetic self-check example; not a formal case result"
+  ],
+  "change_records": [
+    {
+      "at": "2026-12-18T23:53:42Z",
+      "change": "initial assembly",
+      "reason": "assembled from work/appraisal.graded.json, retrieval_trace.json, review_log.json"
+    }
+  ],
+  "run": {
+    "generated_at": "2026-12-18T23:53:42Z",
+    "python": "3.14.6",
+    "input_dir": "work/_selfcheck/case",
+    "work_dir": "work/_selfcheck/work",
+    "output_dir": "work/_selfcheck/output",
+    "scripts": [
+      "probe_env.py",
+      "discover_input.py",
+      "extract_docs.py",
+      "grade_appraisal.py",
+      "assemble_outputs.py",
+      "validate_outputs.py"
+    ]
+  },
+  "quality_appraisal": "quality_appraisal.json",
+  "evidence": "evidence.json",
+  "retrieval_trace": "retrieval_trace.json",
+  "review_log": "review_log.json",
+  "report": "appraisal_report.md"
+}

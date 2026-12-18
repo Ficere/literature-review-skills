@@ -1,0 +1,35 @@
+{
+  "case_id": "<CASE_ID>",
+  "research_question": "<研究问题>",
+  "scope": {
+    "sources": ["<来源（注明是否为本地快照）>"],
+    "languages": ["en"],
+    "date_range": "<日期范围，或 unknown>",
+    "inclusion_criteria": ["<纳入标准>"],
+    "exclusion_criteria": ["<排除标准>"]
+  },
+  "queries": [
+    {"id": "Q1", "source": "<来源>", "query": "<检索式>", "provenance": "<来自哪个输入响应/查询日志/本地快照>", "executed": true, "n_results": 0}
+  ],
+  "iterations": [
+    {"round": 1, "action": "<动作>", "outcome": "<结果>", "next": "<下一步>"}
+  ],
+  "candidates": [
+    {
+      "candidate_id": "C1", "title": "<标题>", "year": 2024, "doi": "<DOI 若出现在输入中>",
+      "language": "en", "version": "original|translation|abstract_only|duplicate|preprint|published|accepted_manuscript|unknown",
+      "source": "<来源>", "source_locator": "<输入文件/路径/响应 id>",
+      "decision": "include|exclude|borderline", "relevance": "high|medium|low",
+      "rationale": "<相关性/筛选依据>", "doc": "D1", "evidence": [], "missing_fields": []
+    }
+  ],
+  "duplicates": [
+    {"work_id": "W1", "views": ["C1", "C2"], "canonical": "C1", "basis": "<相同 DOI/标题/显式 duplicate 字段>"}
+  ],
+  "coverage": {
+    "claimed_sources": ["<来源>"], "completed_sources": ["<来源>"],
+    "not_completed_sources": [], "claimed_languages": ["en"], "complete": true
+  },
+  "gaps": [],
+  "limits": ["<范围/覆盖/不能声称实时或全量等>"]
+}

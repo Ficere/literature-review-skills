@@ -1,0 +1,32 @@
+{
+  "case_id": "<CASE_ID>",
+  "research_question": "<研究问题；来自输入/task.md>",
+  "documents": [
+    {
+      "doc": "D1",
+      "label": "short-label",
+      "title": "<文献标题>",
+      "study_type": "rct|cohort|case_control|cross_sectional|diagnostic|systematic_review|meta_analysis|qualitative|preclinical|case_report|modeling|other|unclear",
+      "scope": "full_text|partial_text|abstract_only|unknown",
+      "evidence": [
+        {"id": "E01", "quote": "<从原文逐字复制的引文>", "note": "<位置/说明>"},
+        {"id": "E02", "not_reported": true, "search_terms": ["<具体检索词 1>", "<具体检索词 2>"], "note": "<检索范围>"}
+      ],
+      "domains": {
+        "design_conduct": {"judgment": "some_concerns", "evidence": ["E01"], "rationale": "<依据>"},
+        "sample_sampling": {"judgment": "unclear", "evidence": [], "rationale": "<缺什么证据>"},
+        "measurement_outcomes": {"judgment": "unclear", "evidence": [], "rationale": "<缺什么证据>"},
+        "statistical_reporting": {"judgment": "unclear", "evidence": [], "rationale": "<缺什么证据>"}
+      },
+      "type_checkpoints": [
+        {"id": "T1", "name": "<类型检查点名称>", "judgment": "some_concerns", "evidence": ["E01"], "rationale": "<依据>"}
+      ],
+      "reporting": [
+        {"item": "<报告条目>", "status": "reported|not_reported|unclear|not_applicable", "evidence": ["E01"], "note": ""}
+      ],
+      "notes": "",
+      "limitations": []
+    }
+  ],
+  "limitations": ["<整次评价的局限>"]
+}

@@ -1,0 +1,18 @@
+{
+  "review_status": "not_human_reviewed",
+  "reviewer": "self-check (single agent, no independent second reviewer)",
+  "entries": [],
+  "open_disagreements": [],
+  "rule_updates": [
+    {
+      "change": "absence evidence must list specific search terms; generic terms rejected",
+      "reason": "avoid claiming 'not reported' when the concept is reported with different wording",
+      "status": "adopted"
+    }
+  ],
+  "limitations": [
+    "No independent second reviewer in this synthetic run; disagreement workflow not exercised."
+  ],
+  "case_id": "SELF-QA-01",
+  "generated_at": "2026-12-18T23:53:42Z"
+}

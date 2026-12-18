@@ -1,0 +1,47 @@
+{
+  "case_id": "SELF-QA-01",
+  "note": "Synthetic, self-authored example case (fictional trial/cohort, fictional 10.5555 DOIs). It is NOT a formal hidden case and NOT a prepared answer.",
+  "research_question": "In adults with type 2 diabetes, does a daily 30-minute walking programme lower HbA1c at 12 weeks compared with usual care?",
+  "search_scope": {
+    "sources": ["Crossref (organizer-local snapshot)", "Europe PMC (organizer-local snapshot)"],
+    "languages": ["en"],
+    "date_range": "2015-2025",
+    "inclusion_criteria": ["adults with type 2 diabetes", "walking intervention or exposure", "HbA1c outcome"],
+    "exclusion_criteria": ["animal-only studies", "conference abstracts without outcome data"]
+  },
+  "import_states": {
+    "crossref": "imported 2 of 2 records",
+    "europepmc": "partial: 1 of 2 records imported",
+    "fulltext": "partial: one record is abstract-only"
+  },
+  "output_contract": {
+    "quality_appraisal": "quality_appraisal.json",
+    "evidence": "evidence.json",
+    "retrieval_trace": "retrieval_trace.json",
+    "review_log": "review_log.json",
+    "report": "appraisal_report.md"
+  },
+  "documents": [
+    {
+      "doc_id": "syn-rct-01",
+      "title": "Walking for 30 minutes daily in adults with type 2 diabetes: a randomised trial (synthetic example)",
+      "doi": "10.5555/synthetic.qa.0001",
+      "pmid": "SYN00000001",
+      "year": 2023,
+      "journal": "Journal of Synthetic Trials",
+      "language": "en",
+      "version": "original",
+      "text": "Abstract\n\nWe randomly assigned 84 adults with type 2 diabetes to daily 30-minute walking (n=42) or usual care (n=42) for 12 weeks. The primary outcome was HbA1c at 12 weeks.\n\nMethods\n\nParticipants were recruited from a single outpatient clinic by convenience sampling. The sample size was not based on a formal a priori estimation. Randomisation used a computer-generated sequence; allocation was concealed in sequentially numbered opaque envelopes. Participants and outcome assessors were not blinded. HbA1c was measured at baseline and 12 weeks in a central laboratory. The analysis excluded 9 participants (11%) who withdrew and used complete-case analysis. We tested five secondary outcomes without adjustment for multiple comparisons.\n\nResults\n\nForty-two participants were randomised to each group. In the complete-case analysis, the between-group difference in HbA1c was -0.5% (95% CI -0.8 to -0.2; p=0.03).\n\nDiscussion\n\nThe main limitation is the small convenience sample and the absence of blinding of outcome assessors.\n\nEthics\n\nThe study was approved by the institutional review board of Example Hospital (approval no. SYN-2023-01), and all participants provided written informed consent.\n\nFunding\n\nThis work was supported by an institutional grant. The authors declare no conflict of interest.\n\nData availability\n\nData are available from the corresponding author on reasonable request."
+    },
+    {
+      "doc_id": "syn-cohort-02",
+      "title": "Daily walking and HbA1c in a retrospective cohort (synthetic example, abstract only)",
+      "doi": "10.5555/synthetic.qa.0002",
+      "year": 2021,
+      "journal": "Synthetic Diabetes Reports",
+      "language": "en",
+      "version": "abstract_only",
+      "abstract": "We examined the association between daily walking and HbA1c in a retrospective cohort of 120 adults with type 2 diabetes (synthetic abstract). We found a lower HbA1c among walkers (mean difference -0.4%, p=0.02)."
+    }
+  ]
+}

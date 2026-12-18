@@ -1,0 +1,408 @@
+{
+  "generated_at": "2026-12-18T23:53:42Z",
+  "case_id": "SELF-QA-01",
+  "items": [
+    {
+      "evidence_id": "D1:E01",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "We randomly assigned 84 adults with type 2 diabetes to daily 30-minute walking (n=42) or usual care (n=42) for 12 weeks.",
+      "spans": [
+        {
+          "char_start": 277,
+          "char_end": 397,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 277,
+        "char_end": 397
+      },
+      "local_id": "E01"
+    },
+    {
+      "evidence_id": "D1:E02",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "Participants and outcome assessors were not blinded.",
+      "spans": [
+        {
+          "char_start": 715,
+          "char_end": 767,
+          "block_id": "b0003",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0003",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 715,
+        "char_end": 767
+      },
+      "local_id": "E02"
+    },
+    {
+      "evidence_id": "D1:E03",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "Participants were recruited from a single outpatient clinic by convenience sampling.",
+      "spans": [
+        {
+          "char_start": 449,
+          "char_end": 533,
+          "block_id": "b0003",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0003",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 449,
+        "char_end": 533
+      },
+      "local_id": "E03"
+    },
+    {
+      "evidence_id": "D1:E04",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "absence",
+      "status": "verified_absence",
+      "doc_id": "D1",
+      "quote": "",
+      "search_terms": [
+        "power calculation",
+        "sample size calculation",
+        "sample size estimation"
+      ],
+      "matched_terms": [],
+      "locator": {
+        "note": "searched full indexed text of D1",
+        "blocks_searched": 11
+      },
+      "local_id": "E04"
+    },
+    {
+      "evidence_id": "D1:E05",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "HbA1c was measured at baseline and 12 weeks in a central laboratory.",
+      "spans": [
+        {
+          "char_start": 768,
+          "char_end": 836,
+          "block_id": "b0003",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0003",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 768,
+        "char_end": 836
+      },
+      "local_id": "E05"
+    },
+    {
+      "evidence_id": "D1:E06",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "The analysis excluded 9 participants (11%) who withdrew and used complete-case analysis.",
+      "spans": [
+        {
+          "char_start": 837,
+          "char_end": 925,
+          "block_id": "b0003",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0003",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 837,
+        "char_end": 925
+      },
+      "local_id": "E06"
+    },
+    {
+      "evidence_id": "D1:E07",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "We tested five secondary outcomes without adjustment for multiple comparisons.",
+      "spans": [
+        {
+          "char_start": 926,
+          "char_end": 1004,
+          "block_id": "b0003",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0003",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 926,
+        "char_end": 1004
+      },
+      "local_id": "E07"
+    },
+    {
+      "evidence_id": "D1:E08",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "Randomisation used a computer-generated sequence; allocation was concealed in sequentially numbered opaque envelopes.",
+      "spans": [
+        {
+          "char_start": 597,
+          "char_end": 714,
+          "block_id": "b0003",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0003",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 597,
+        "char_end": 714
+      },
+      "local_id": "E08"
+    },
+    {
+      "evidence_id": "D1:E09",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "The study was approved by the institutional review board of Example Hospital (approval no. SYN-2023-01), and all participants provided written informed consent.",
+      "spans": [
+        {
+          "char_start": 1297,
+          "char_end": 1457,
+          "block_id": "b0009",
+          "page": 1,
+          "section": "Ethics",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0009",
+        "page": 1,
+        "section": "Ethics",
+        "char_start": 1297,
+        "char_end": 1457
+      },
+      "local_id": "E09"
+    },
+    {
+      "evidence_id": "D1:E10",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "The authors declare no conflict of interest.",
+      "spans": [
+        {
+          "char_start": 1517,
+          "char_end": 1561,
+          "block_id": "b0011",
+          "page": 1,
+          "section": "Funding",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0011",
+        "page": 1,
+        "section": "Funding",
+        "char_start": 1517,
+        "char_end": 1561
+      },
+      "local_id": "E10"
+    },
+    {
+      "evidence_id": "D1:E11",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "Data are available from the corresponding author on reasonable request.",
+      "spans": [
+        {
+          "char_start": 1582,
+          "char_end": 1653,
+          "block_id": "b0011",
+          "page": 1,
+          "section": "Funding",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0011",
+        "page": 1,
+        "section": "Funding",
+        "char_start": 1582,
+        "char_end": 1653
+      },
+      "local_id": "E11"
+    },
+    {
+      "evidence_id": "D1:E12",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "absence",
+      "status": "verified_absence",
+      "doc_id": "D1",
+      "quote": "",
+      "search_terms": [
+        "trial registration",
+        "ClinicalTrials.gov",
+        "ISRCTN",
+        "registered protocol"
+      ],
+      "matched_terms": [],
+      "locator": {
+        "note": "searched full indexed text of D1",
+        "blocks_searched": 11
+      },
+      "local_id": "E12"
+    },
+    {
+      "evidence_id": "D1:E13",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "absence",
+      "status": "verified_absence",
+      "doc_id": "D1",
+      "quote": "",
+      "search_terms": [
+        "power calculation",
+        "sample size calculation",
+        "sample size estimation",
+        "a priori sample size"
+      ],
+      "matched_terms": [],
+      "locator": {
+        "note": "searched full indexed text of D1",
+        "blocks_searched": 11
+      },
+      "local_id": "E13"
+    },
+    {
+      "evidence_id": "D2:E01",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D2",
+      "quote": "We examined the association between daily walking and HbA1c in a retrospective cohort of 120 adults with type 2 diabetes (synthetic abstract).",
+      "spans": [
+        {
+          "char_start": 245,
+          "char_end": 387,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D2",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 245,
+        "char_end": 387
+      },
+      "local_id": "E01"
+    },
+    {
+      "evidence_id": "D2:E02",
+      "source": "appraisal.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D2",
+      "quote": "We found a lower HbA1c among walkers (mean difference -0.4%, p=0.02).",
+      "spans": [
+        {
+          "char_start": 388,
+          "char_end": 457,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D2",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 388,
+        "char_end": 457
+      },
+      "local_id": "E02"
+    }
+  ],
+  "counts": {
+    "verbatim": 12,
+    "verified_absence": 3
+  }
+}

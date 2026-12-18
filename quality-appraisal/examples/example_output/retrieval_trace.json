@@ -1,0 +1,147 @@
+{
+  "case_id": "SELF-QA-01",
+  "research_question": "In adults with type 2 diabetes, does a daily 30-minute walking programme lower HbA1c at 12 weeks compared with usual care?",
+  "scope": {
+    "sources": [
+      "Crossref (organizer-local snapshot)",
+      "Europe PMC (organizer-local snapshot)"
+    ],
+    "languages": [
+      "en"
+    ],
+    "date_range": "2015-2025",
+    "inclusion_criteria": [
+      "adult T2D",
+      "walking intervention/exposure",
+      "HbA1c outcome"
+    ],
+    "exclusion_criteria": [
+      "animal-only",
+      "abstract without outcome data"
+    ]
+  },
+  "queries": [
+    {
+      "id": "Q1",
+      "source": "Crossref",
+      "query": "daily walking AND type 2 diabetes AND HbA1c",
+      "provenance": "case.json import_states.crossref (organizer-local snapshot)",
+      "executed": true,
+      "n_results": 2
+    },
+    {
+      "id": "Q2",
+      "source": "Europe PMC",
+      "query": "walking AND HbA1c AND adults",
+      "provenance": "case.json import_states.europepmc (partial: 1 of 2 records imported)",
+      "executed": true,
+      "n_results": 1
+    }
+  ],
+  "iterations": [
+    {
+      "round": 1,
+      "action": "run both organizer-local snapshots",
+      "outcome": "3 records retrieved, 1 explicit duplicate",
+      "next": "screen and appraise available full texts/abstracts"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "C1",
+      "doc": "D1",
+      "title": "Walking for 30 minutes daily in adults with type 2 diabetes: a randomised trial (synthetic example)",
+      "year": 2023,
+      "doi": "10.5555/synthetic.qa.0001",
+      "language": "en",
+      "version": "original",
+      "source": "Crossref",
+      "source_locator": "case.json#documents[0]",
+      "decision": "include",
+      "relevance": "high",
+      "rationale": "RCT in adults with T2D; HbA1c primary outcome at 12 weeks matches the question.",
+      "evidence": [
+        "D1:E01"
+      ]
+    },
+    {
+      "candidate_id": "C2",
+      "doc": "D2",
+      "title": "Daily walking and HbA1c in a retrospective cohort (synthetic example, abstract only)",
+      "year": 2021,
+      "doi": "10.5555/synthetic.qa.0002",
+      "language": "en",
+      "version": "abstract_only",
+      "source": "Europe PMC",
+      "source_locator": "case.json#documents[1]",
+      "decision": "include",
+      "relevance": "medium",
+      "rationale": "Same population and outcome but abstract-only and retrospective; appraise with low confidence.",
+      "evidence": [
+        "D2:E01"
+      ]
+    },
+    {
+      "candidate_id": "C3",
+      "title": "Walking for 30 minutes daily in adults with type 2 diabetes: a randomised trial (synthetic example)",
+      "year": 2023,
+      "doi": "10.5555/synthetic.qa.0001",
+      "language": "en",
+      "version": "duplicate",
+      "source": "Europe PMC",
+      "source_locator": "case.json#import_states.europepmc",
+      "decision": "exclude",
+      "relevance": "low",
+      "rationale": "Duplicate of C1: identical DOI and title in the Europe PMC snapshot; merged into W1 and counted once.",
+      "evidence": []
+    }
+  ],
+  "duplicates": [
+    {
+      "work_id": "W1",
+      "views": [
+        "C1",
+        "C3"
+      ],
+      "canonical": "C1",
+      "basis": "identical DOI 10.5555/synthetic.qa.0001 and identical title"
+    }
+  ],
+  "coverage": {
+    "claimed_sources": [
+      "Crossref",
+      "Europe PMC"
+    ],
+    "completed_sources": [
+      "Crossref"
+    ],
+    "not_completed_sources": [
+      "Europe PMC (partial: 1 of 2 records imported)"
+    ],
+    "claimed_languages": [
+      "en"
+    ],
+    "complete": false
+  },
+  "gaps": [
+    {
+      "type": "not_imported",
+      "detail": "Europe PMC snapshot is partial: only 1 of 2 records imported; the remaining record is unavailable in this run",
+      "impact": "one record may be missing"
+    },
+    {
+      "type": "missing_fulltext",
+      "detail": "D2 has only an abstract; conduct domains cannot be appraised",
+      "impact": "D2 judged with low confidence"
+    }
+  ],
+  "limits": [
+    "Organizer-local snapshots only; no live remote coverage or full bibliographic verification",
+    "Partial import and an abstract-only record: see gaps; not a complete evidence synthesis",
+    "Synthetic self-check example; not a formal case result"
+  ],
+  "evidence_refs": [
+    "D1:E01",
+    "D2:E01"
+  ]
+}
