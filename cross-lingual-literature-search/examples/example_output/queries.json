@@ -1,0 +1,257 @@
+{
+  "generated_at": "2026-12-19T00:11:16Z",
+  "case_id": "SELF-XLING-01",
+  "questions": [
+    {
+      "question_id": "Q1",
+      "question": "Encontre o artigo original em português e a tradução completa publicada em inglês sobre a inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno.",
+      "source_language": "pt",
+      "target_languages": [
+        "en"
+      ],
+      "known_item_hints": {
+        "title": "Inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno",
+        "doi": "10.5555/synth.pt.0001"
+      },
+      "schema_path": "$.research_questions[0]",
+      "interpretation": ""
+    },
+    {
+      "question_id": "Q2",
+      "question": "Find the English-language original study and its Portuguese abstract-only version on antimicrobial photodynamic therapy of oral biofilms.",
+      "source_language": "en",
+      "target_languages": [
+        "pt"
+      ],
+      "known_item_hints": {
+        "title": "Antimicrobial photodynamic therapy of oral biofilms",
+        "doi": "10.5555/synth.en.0002"
+      },
+      "schema_path": "$.research_questions[1]",
+      "interpretation": ""
+    },
+    {
+      "question_id": "Q3",
+      "question": "Localize o estudo original em inglês e a cópia duplicada sobre a inativação fotodinâmica mediada por azul de metileno de biofilmes orais multiespécies.",
+      "source_language": "pt",
+      "target_languages": [
+        "en"
+      ],
+      "known_item_hints": {
+        "title": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms",
+        "doi": "10.5555/synth.en.0003"
+      },
+      "schema_path": "$.research_questions[2]",
+      "interpretation": ""
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "Q1-pt",
+      "question_id": "Q1",
+      "language": "pt",
+      "language_name": "Portuguese",
+      "query": "\"inativação fotodinâmica\" OR fotodinâmica OR biofilme OR biofilmes OR \"Candida albicans\" OR \"C. albicans\" OR \"azul de metileno\" OR \"terapia fotodinâmica antimicrobiana\" OR \"terapia fotodinâmica\" OR fotossensibilizador OR fotossensibilizadores OR \"biofilmes orais\" OR \"biofilme oral\" OR \"biofilme oral multiespécies\"",
+      "terms": [
+        "inativação fotodinâmica",
+        "fotodinâmica",
+        "biofilme",
+        "biofilmes",
+        "Candida albicans",
+        "C. albicans",
+        "azul de metileno",
+        "terapia fotodinâmica antimicrobiana",
+        "terapia fotodinâmica",
+        "fotossensibilizador",
+        "fotossensibilizadores",
+        "biofilmes orais",
+        "biofilme oral",
+        "biofilme oral multiespécies"
+      ],
+      "excluded_false_friends": [],
+      "source_language": "pt",
+      "provenance": "glossary-derived from term_table.json (no live machine translation; per-term provenance/confidence/back-translation recorded)",
+      "strategy": "OR-expanded terminology query; false friends excluded; version/language labels checked after retrieval",
+      "known_item_hints": {
+        "title": "Inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno",
+        "doi": "10.5555/synth.pt.0001"
+      }
+    },
+    {
+      "query_id": "Q1-en",
+      "question_id": "Q1",
+      "language": "en",
+      "language_name": "English",
+      "query": "\"photodynamic inactivation\" OR \"photodynamic therapy\" OR biofilm OR biofilms OR \"Candida albicans\" OR \"C. albicans\" OR \"methylene blue\" OR \"methylthioninium chloride\" OR \"antimicrobial photodynamic therapy\" OR aPDT OR \"antimicrobial photodynamic inactivation\" OR photosensitizer OR photosensitiser OR \"oral biofilms\" OR \"oral biofilm\" OR \"multispecies oral biofilms\"",
+      "terms": [
+        "photodynamic inactivation",
+        "photodynamic therapy",
+        "biofilm",
+        "biofilms",
+        "Candida albicans",
+        "C. albicans",
+        "methylene blue",
+        "methylthioninium chloride",
+        "antimicrobial photodynamic therapy",
+        "aPDT",
+        "antimicrobial photodynamic inactivation",
+        "photosensitizer",
+        "photosensitiser",
+        "oral biofilms",
+        "oral biofilm",
+        "multispecies oral biofilms"
+      ],
+      "excluded_false_friends": [
+        "inactivation photodynamic",
+        "methyl blue",
+        "photosynthesis"
+      ],
+      "source_language": "pt",
+      "provenance": "glossary-derived from term_table.json (no live machine translation; per-term provenance/confidence/back-translation recorded)",
+      "strategy": "OR-expanded terminology query; false friends excluded; version/language labels checked after retrieval",
+      "known_item_hints": {
+        "title": "Inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno",
+        "doi": "10.5555/synth.pt.0001"
+      }
+    },
+    {
+      "query_id": "Q2-en",
+      "question_id": "Q2",
+      "language": "en",
+      "language_name": "English",
+      "query": "\"photodynamic inactivation\" OR \"photodynamic therapy\" OR biofilm OR biofilms OR \"Candida albicans\" OR \"C. albicans\" OR \"methylene blue\" OR \"methylthioninium chloride\" OR \"antimicrobial photodynamic therapy\" OR aPDT OR \"antimicrobial photodynamic inactivation\" OR photosensitizer OR photosensitiser OR \"oral biofilms\" OR \"oral biofilm\" OR \"multispecies oral biofilms\"",
+      "terms": [
+        "photodynamic inactivation",
+        "photodynamic therapy",
+        "biofilm",
+        "biofilms",
+        "Candida albicans",
+        "C. albicans",
+        "methylene blue",
+        "methylthioninium chloride",
+        "antimicrobial photodynamic therapy",
+        "aPDT",
+        "antimicrobial photodynamic inactivation",
+        "photosensitizer",
+        "photosensitiser",
+        "oral biofilms",
+        "oral biofilm",
+        "multispecies oral biofilms"
+      ],
+      "excluded_false_friends": [
+        "inactivation photodynamic",
+        "methyl blue",
+        "photosynthesis"
+      ],
+      "source_language": "en",
+      "provenance": "glossary-derived from term_table.json (no live machine translation; per-term provenance/confidence/back-translation recorded)",
+      "strategy": "OR-expanded terminology query; false friends excluded; version/language labels checked after retrieval",
+      "known_item_hints": {
+        "title": "Antimicrobial photodynamic therapy of oral biofilms",
+        "doi": "10.5555/synth.en.0002"
+      }
+    },
+    {
+      "query_id": "Q2-pt",
+      "question_id": "Q2",
+      "language": "pt",
+      "language_name": "Portuguese",
+      "query": "\"inativação fotodinâmica\" OR fotodinâmica OR biofilme OR biofilmes OR \"Candida albicans\" OR \"C. albicans\" OR \"azul de metileno\" OR \"terapia fotodinâmica antimicrobiana\" OR \"terapia fotodinâmica\" OR fotossensibilizador OR fotossensibilizadores OR \"biofilmes orais\" OR \"biofilme oral\" OR \"biofilme oral multiespécies\"",
+      "terms": [
+        "inativação fotodinâmica",
+        "fotodinâmica",
+        "biofilme",
+        "biofilmes",
+        "Candida albicans",
+        "C. albicans",
+        "azul de metileno",
+        "terapia fotodinâmica antimicrobiana",
+        "terapia fotodinâmica",
+        "fotossensibilizador",
+        "fotossensibilizadores",
+        "biofilmes orais",
+        "biofilme oral",
+        "biofilme oral multiespécies"
+      ],
+      "excluded_false_friends": [],
+      "source_language": "en",
+      "provenance": "glossary-derived from term_table.json (no live machine translation; per-term provenance/confidence/back-translation recorded)",
+      "strategy": "OR-expanded terminology query; false friends excluded; version/language labels checked after retrieval",
+      "known_item_hints": {
+        "title": "Antimicrobial photodynamic therapy of oral biofilms",
+        "doi": "10.5555/synth.en.0002"
+      }
+    },
+    {
+      "query_id": "Q3-pt",
+      "question_id": "Q3",
+      "language": "pt",
+      "language_name": "Portuguese",
+      "query": "\"inativação fotodinâmica\" OR fotodinâmica OR biofilme OR biofilmes OR \"Candida albicans\" OR \"C. albicans\" OR \"azul de metileno\" OR \"terapia fotodinâmica antimicrobiana\" OR \"terapia fotodinâmica\" OR fotossensibilizador OR fotossensibilizadores OR \"biofilmes orais\" OR \"biofilme oral\" OR \"biofilme oral multiespécies\"",
+      "terms": [
+        "inativação fotodinâmica",
+        "fotodinâmica",
+        "biofilme",
+        "biofilmes",
+        "Candida albicans",
+        "C. albicans",
+        "azul de metileno",
+        "terapia fotodinâmica antimicrobiana",
+        "terapia fotodinâmica",
+        "fotossensibilizador",
+        "fotossensibilizadores",
+        "biofilmes orais",
+        "biofilme oral",
+        "biofilme oral multiespécies"
+      ],
+      "excluded_false_friends": [],
+      "source_language": "pt",
+      "provenance": "glossary-derived from term_table.json (no live machine translation; per-term provenance/confidence/back-translation recorded)",
+      "strategy": "OR-expanded terminology query; false friends excluded; version/language labels checked after retrieval",
+      "known_item_hints": {
+        "title": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms",
+        "doi": "10.5555/synth.en.0003"
+      }
+    },
+    {
+      "query_id": "Q3-en",
+      "question_id": "Q3",
+      "language": "en",
+      "language_name": "English",
+      "query": "\"photodynamic inactivation\" OR \"photodynamic therapy\" OR biofilm OR biofilms OR \"Candida albicans\" OR \"C. albicans\" OR \"methylene blue\" OR \"methylthioninium chloride\" OR \"antimicrobial photodynamic therapy\" OR aPDT OR \"antimicrobial photodynamic inactivation\" OR photosensitizer OR photosensitiser OR \"oral biofilms\" OR \"oral biofilm\" OR \"multispecies oral biofilms\"",
+      "terms": [
+        "photodynamic inactivation",
+        "photodynamic therapy",
+        "biofilm",
+        "biofilms",
+        "Candida albicans",
+        "C. albicans",
+        "methylene blue",
+        "methylthioninium chloride",
+        "antimicrobial photodynamic therapy",
+        "aPDT",
+        "antimicrobial photodynamic inactivation",
+        "photosensitizer",
+        "photosensitiser",
+        "oral biofilms",
+        "oral biofilm",
+        "multispecies oral biofilms"
+      ],
+      "excluded_false_friends": [
+        "inactivation photodynamic",
+        "methyl blue",
+        "photosynthesis"
+      ],
+      "source_language": "pt",
+      "provenance": "glossary-derived from term_table.json (no live machine translation; per-term provenance/confidence/back-translation recorded)",
+      "strategy": "OR-expanded terminology query; false friends excluded; version/language labels checked after retrieval",
+      "known_item_hints": {
+        "title": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms",
+        "doi": "10.5555/synth.en.0003"
+      }
+    }
+  ],
+  "missing_language_queries": [],
+  "gaps": [],
+  "note": "Queries are derived from the validated term table. They are not live searches; the corpus_search.py step searches only the indexed input views."
+}

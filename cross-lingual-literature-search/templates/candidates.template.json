@@ -1,0 +1,41 @@
+{
+  "case_id": "<CASE_ID>",
+  "search_scope": {
+    "corpus": "<organizer-local snapshot ... no live remote coverage>",
+    "sources": ["<case.json views / 文件>"],
+    "languages": ["pt", "en"],
+    "date_range": "<日期范围或 unknown>",
+    "inclusion_criteria": ["<...>"],
+    "exclusion_criteria": ["<...>"]
+  },
+  "questions": [
+    {"question_id": "Q1", "status": "answered|partial|no_result",
+     "interpretation": "<known-item: 找哪篇/哪些视图（>=6 字符）>",
+     "query_ids": ["Q1-pt", "Q1-en"], "result_ids": ["R1"], "notes": ""}
+  ],
+  "results": [
+    {
+      "result_id": "R1", "question_id": "Q1", "view_id": "V1", "work_id": "W1",
+      "title": "<原文标题>", "title_translation": "<译文标题（仅对照）>",
+      "authors": "<...>", "year": 2022, "doi": "<输入中出现的 DOI>",
+      "source": "<来源>", "source_locator": "case.json#views[0]", "url": "<...>",
+      "language_of_metadata": "pt", "language_of_body": "pt",
+      "version": "original|translation|abstract_only|duplicate|preprint|published|accepted_manuscript|unknown",
+      "is_original": true, "attribution": "<署名/出处，没有写 not stated>",
+      "match_terms": [
+        {"term": "<术语>", "lang": "pt", "where": "title|abstract|body", "quote": "<视图里的逐字引文>"}
+      ],
+      "relevance": "high|medium|low", "score": 1.0, "decision": "include|exclude|borderline",
+      "rationale": "<为什么选/不选，>=8 字符>",
+      "back_translation": {"performed": false, "back_translation": "", "verdict": "not_needed", "note": ""},
+      "missing_fields": [], "notes": ""
+    }
+  ],
+  "coverage": {"complete": false, "views_total": 6, "unique_works": 3, "duplicate_views": 1},
+  "gaps": [
+    {"type": "language_gap|no_result|missing_translation|missing_fulltext|metadata_conflict|not_imported|permission|api_error|other",
+     "question_id": "Q2", "language": "pt", "detail": "<说明>", "impact": "<影响>"}
+  ],
+  "limits": ["Only the provided local corpus/snapshot was searched; no live coverage, no unseen-language guarantee; language/version labels rely on provided metadata plus heuristic detection."],
+  "notes": ""
+}

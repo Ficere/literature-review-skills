@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-19T00:11:16Z",
+  "case_id": "SELF-XLING-01",
+  "rule": "included results matching low/medium-confidence or semantically risky terms require back_translation (performed=true, verdict same_meaning|different_meaning); different_meaning is never included",
+  "counts": {
+    "results_checked": 7,
+    "performed": 1,
+    "same_meaning": 1,
+    "different_meaning": 0,
+    "not_required": 0
+  },
+  "items": [
+    {
+      "result_id": "R1",
+      "question_id": "Q1",
+      "view_id": "V1",
+      "decision": "include",
+      "risk_terms": [],
+      "risk_detail": [],
+      "performed": false,
+      "back_translation": "",
+      "verdict": "not_needed",
+      "note": "No low/medium-confidence or risky term used for this match."
+    },
+    {
+      "result_id": "R2",
+      "question_id": "Q1",
+      "view_id": "V2",
+      "decision": "include",
+      "risk_terms": [],
+      "risk_detail": [],
+      "performed": false,
+      "back_translation": "",
+      "verdict": "not_needed",
+      "note": "Matched terms are high-confidence parallel-text equivalents."
+    },
+    {
+      "result_id": "R3",
+      "question_id": "Q2",
+      "view_id": "V3",
+      "decision": "include",
+      "risk_terms": [
+        "photodynamic therapy"
+      ],
+      "risk_detail": [
+        {
+          "term": "photodynamic therapy",
+          "type": "broader",
+          "confidence": "medium",
+          "semantic_risk": "medium"
+        }
+      ],
+      "performed": true,
+      "back_translation": "terapia fotodinâmica",
+      "verdict": "same_meaning",
+      "note": "Broader term 'photodynamic therapy' back-translates to 'terapia fotodinâmica'; same domain meaning confirmed; the result is anchored by the exact title match 'Antimicrobial photodynamic therapy of oral biofilms'."
+    },
+    {
+      "result_id": "R4",
+      "question_id": "Q2",
+      "view_id": "V4",
+      "decision": "include",
+      "risk_terms": [],
+      "risk_detail": [],
+      "performed": false,
+      "back_translation": "",
+      "verdict": "not_needed",
+      "note": "Source-language Portuguese terms matched directly."
+    },
+    {
+      "result_id": "R5",
+      "question_id": "Q3",
+      "view_id": "V5",
+      "decision": "include",
+      "risk_terms": [],
+      "risk_detail": [],
+      "performed": false,
+      "back_translation": "",
+      "verdict": "not_needed",
+      "note": "High-confidence parallel-text equivalents matched in the title."
+    },
+    {
+      "result_id": "R6",
+      "question_id": "Q3",
+      "view_id": "V6",
+      "decision": "exclude",
+      "risk_terms": [],
+      "risk_detail": [],
+      "performed": false,
+      "back_translation": "",
+      "verdict": "not_needed",
+      "note": ""
+    },
+    {
+      "result_id": "R7",
+      "question_id": "Q1",
+      "view_id": "V4",
+      "decision": "exclude",
+      "risk_terms": [],
+      "risk_detail": [],
+      "performed": false,
+      "back_translation": "",
+      "verdict": "not_needed",
+      "note": ""
+    }
+  ]
+}

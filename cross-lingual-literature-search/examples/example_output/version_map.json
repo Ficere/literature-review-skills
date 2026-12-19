@@ -1,0 +1,205 @@
+{
+  "generated_at": "2026-12-19T00:11:16Z",
+  "counts": {
+    "views": 6,
+    "works": 3,
+    "multi_view_works": 3,
+    "duplicate_views": 1,
+    "unique_works": 3,
+    "views_in_multi_view_works": 6
+  },
+  "works": [
+    {
+      "work_id": "W1",
+      "views": [
+        "V1",
+        "V2"
+      ],
+      "canonical_view": "V1",
+      "basis": [
+        "explicit translation_of: V1"
+      ],
+      "confidence": "high",
+      "languages": [
+        "en",
+        "pt"
+      ],
+      "versions": [
+        "original",
+        "translation"
+      ],
+      "titles": {
+        "V1": "Inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno: um estudo in vitro sintético",
+        "V2": "Photodynamic inactivation of Candida albicans biofilms with methylene blue: a synthetic English translation of Silva & Costa (2022)"
+      },
+      "dois": {
+        "V1": "10.5555/synth.pt.0001",
+        "V2": "10.5555/synth.en.0001"
+      }
+    },
+    {
+      "work_id": "W2",
+      "views": [
+        "V3",
+        "V4"
+      ],
+      "canonical_view": "V3",
+      "basis": [
+        "explicit translation_of: V3"
+      ],
+      "confidence": "high",
+      "languages": [
+        "en",
+        "pt"
+      ],
+      "versions": [
+        "abstract_only",
+        "original"
+      ],
+      "titles": {
+        "V3": "Antimicrobial photodynamic therapy of oral biofilms: a synthetic in vitro study",
+        "V4": "Terapia fotodinâmica antimicrobiana de biofilmes orais: um estudo in vitro sintético (resumo em português)"
+      },
+      "dois": {
+        "V3": "10.5555/synth.en.0002",
+        "V4": "10.5555/synth.pt.0002"
+      }
+    },
+    {
+      "work_id": "W3",
+      "views": [
+        "V5",
+        "V6"
+      ],
+      "canonical_view": "V5",
+      "basis": [
+        "same DOI 10.5555/synth.en.0003",
+        "explicit duplicate_of: V5",
+        "same normalised title+language (en)"
+      ],
+      "confidence": "high",
+      "languages": [
+        "en"
+      ],
+      "versions": [
+        "duplicate",
+        "original"
+      ],
+      "titles": {
+        "V5": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms (synthetic example)",
+        "V6": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms (synthetic example)"
+      },
+      "dois": {
+        "V5": "10.5555/synth.en.0003",
+        "V6": "10.5555/synth.en.0003"
+      }
+    }
+  ],
+  "possible_links": [],
+  "counting_rule": "works are counted once (unique works = len(works)); views of the same work (original/translation/abstract-only/duplicate) are not counted as separate works",
+  "case_id": "SELF-XLING-01",
+  "selected_works": [
+    {
+      "work_id": "W1",
+      "views": [
+        "V1",
+        "V2"
+      ],
+      "canonical_view": "V1",
+      "basis": [
+        "explicit translation_of: V1"
+      ],
+      "confidence": "high",
+      "languages": [
+        "en",
+        "pt"
+      ],
+      "versions": [
+        "original",
+        "translation"
+      ],
+      "titles": {
+        "V1": "Inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno: um estudo in vitro sintético",
+        "V2": "Photodynamic inactivation of Candida albicans biofilms with methylene blue: a synthetic English translation of Silva & Costa (2022)"
+      },
+      "dois": {
+        "V1": "10.5555/synth.pt.0001",
+        "V2": "10.5555/synth.en.0001"
+      },
+      "included_result_ids": [
+        "R1",
+        "R2"
+      ],
+      "returned": true,
+      "counted_once": true
+    },
+    {
+      "work_id": "W2",
+      "views": [
+        "V3",
+        "V4"
+      ],
+      "canonical_view": "V3",
+      "basis": [
+        "explicit translation_of: V3"
+      ],
+      "confidence": "high",
+      "languages": [
+        "en",
+        "pt"
+      ],
+      "versions": [
+        "abstract_only",
+        "original"
+      ],
+      "titles": {
+        "V3": "Antimicrobial photodynamic therapy of oral biofilms: a synthetic in vitro study",
+        "V4": "Terapia fotodinâmica antimicrobiana de biofilmes orais: um estudo in vitro sintético (resumo em português)"
+      },
+      "dois": {
+        "V3": "10.5555/synth.en.0002",
+        "V4": "10.5555/synth.pt.0002"
+      },
+      "included_result_ids": [
+        "R3",
+        "R4"
+      ],
+      "returned": true,
+      "counted_once": true
+    },
+    {
+      "work_id": "W3",
+      "views": [
+        "V5",
+        "V6"
+      ],
+      "canonical_view": "V5",
+      "basis": [
+        "same DOI 10.5555/synth.en.0003",
+        "explicit duplicate_of: V5",
+        "same normalised title+language (en)"
+      ],
+      "confidence": "high",
+      "languages": [
+        "en"
+      ],
+      "versions": [
+        "duplicate",
+        "original"
+      ],
+      "titles": {
+        "V5": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms (synthetic example)",
+        "V6": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms (synthetic example)"
+      },
+      "dois": {
+        "V5": "10.5555/synth.en.0003",
+        "V6": "10.5555/synth.en.0003"
+      },
+      "included_result_ids": [
+        "R5"
+      ],
+      "returned": true,
+      "counted_once": true
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "generated_at": "2026-12-19T00:11:16Z",
+  "case_id": "SELF-XLING-01",
+  "skill": "cross-lingual-literature-search",
+  "skill_version": "1.0.0",
+  "search_scope": {
+    "corpus": "organizer-local snapshot: 6 views of 3 works provided in case.json (no live remote coverage)",
+    "sources": [
+      "case.json views (organizer-local corpus)"
+    ],
+    "languages": [
+      "pt",
+      "en"
+    ],
+    "date_range": "2020-2022 (as provided)",
+    "inclusion_criteria": [
+      "view belongs to the known work asked about",
+      "requested language/version view"
+    ],
+    "exclusion_criteria": [
+      "duplicate views (merged, not counted as a separate answer)",
+      "lexical-overlap hits from a different work"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "Q1",
+      "status": "answered",
+      "interpretation": "Known-item, pt->en: locate the Portuguese original (V1/W1) and its published English full translation (V2/W1) on photodynamic inactivation of Candida albicans biofilms with methylene blue; reject the lexically similar Portuguese abstract of another work (V4/W2).",
+      "query_ids": [
+        "Q1-pt",
+        "Q1-en"
+      ],
+      "result_ids": [
+        "R1",
+        "R2",
+        "R7"
+      ],
+      "notes": ""
+    },
+    {
+      "question_id": "Q2",
+      "status": "answered",
+      "interpretation": "Known-item, en->pt: locate the English original (V3/W2) and its Portuguese abstract-only version (V4/W2) on antimicrobial photodynamic therapy of oral biofilms.",
+      "query_ids": [
+        "Q2-en",
+        "Q2-pt"
+      ],
+      "result_ids": [
+        "R3",
+        "R4"
+      ],
+      "notes": ""
+    },
+    {
+      "question_id": "Q3",
+      "status": "answered",
+      "interpretation": "Known-item, pt->en: locate the English original (V5/W3) and identify the explicit duplicate record (V6/W3); the duplicate is merged into W3 and excluded from the answer.",
+      "query_ids": [
+        "Q3-pt",
+        "Q3-en"
+      ],
+      "result_ids": [
+        "R5",
+        "R6"
+      ],
+      "notes": ""
+    }
+  ],
+  "results": [
+    {
+      "result_id": "R1",
+      "question_id": "Q1",
+      "view_id": "V1",
+      "work_id": "W1",
+      "title": "Inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno: um estudo in vitro sintético",
+      "title_translation": "Photodynamic inactivation of Candida albicans biofilms with methylene blue: a synthetic English translation of Silva & Costa (2022)",
+      "authors": "Silva A, Costa B",
+      "year": 2022,
+      "doi": "10.5555/synth.pt.0001",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Revista Sintética de Microbiologia",
+      "source_locator": "case.json#views[0]",
+      "url": "https://example.org/synth/pt/0001",
+      "language_of_metadata": "pt",
+      "language_of_body": "pt",
+      "version": "original",
+      "is_original": true,
+      "attribution": "Artigo original, Revista Sintética de Microbiologia (Silva & Costa, 2022)",
+      "match_terms": [
+        {
+          "term": "inativação fotodinâmica",
+          "lang": "pt",
+          "where": "title",
+          "quote": "Inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno",
+          "evidence_id": "R1:m1",
+          "locator": {
+            "doc": "D1",
+            "block_id": "b0001",
+            "page": 1,
+            "section": "",
+            "char_start": 16,
+            "char_end": 93
+          }
+        },
+        {
+          "term": "biofilme",
+          "lang": "pt",
+          "where": "body",
+          "quote": "biofilmes de Candida albicans",
+          "evidence_id": "R1:m2",
+          "locator": {
+            "doc": "D1",
+            "block_id": "b0001",
+            "page": 1,
+            "section": "",
+            "char_start": 43,
+            "char_end": 72
+          }
+        }
+      ],
+      "relevance": "high",
+      "score": 1.0,
+      "decision": "include",
+      "rationale": "Portuguese original full text: title/DOI match the known-item hint and all Portuguese query terms occur in title/body; work W1.",
+      "back_translation": {
+        "performed": false,
+        "back_translation": "",
+        "verdict": "not_needed",
+        "note": "No low/medium-confidence or risky term used for this match."
+      },
+      "risk_terms": [],
+      "missing_fields": [],
+      "notes": ""
+    },
+    {
+      "result_id": "R2",
+      "question_id": "Q1",
+      "view_id": "V2",
+      "work_id": "W1",
+      "title": "Photodynamic inactivation of Candida albicans biofilms with methylene blue: a synthetic English translation of Silva & Costa (2022)",
+      "title_translation": "（原文为葡萄牙语；标题译文为已发表英文译本题名）",
+      "authors": "Silva A, Costa B",
+      "year": 2022,
+      "doi": "10.5555/synth.en.0001",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Synthetic Journal of Photobiology (publisher translation)",
+      "source_locator": "case.json#views[1]",
+      "url": "https://example.org/synth/en/0001",
+      "language_of_metadata": "en",
+      "language_of_body": "en",
+      "version": "translation",
+      "is_original": false,
+      "attribution": "Publisher full translation of Silva & Costa (2022), Revista Sintética de Microbiologia",
+      "match_terms": [
+        {
+          "term": "photodynamic inactivation",
+          "lang": "en",
+          "where": "title",
+          "quote": "Photodynamic inactivation of Candida albicans biofilms with methylene blue",
+          "evidence_id": "R2:m1",
+          "locator": {
+            "doc": "D2",
+            "block_id": "b0001",
+            "page": 1,
+            "section": "",
+            "char_start": 16,
+            "char_end": 90
+          }
+        },
+        {
+          "term": "methylene blue",
+          "lang": "en",
+          "where": "title",
+          "quote": "with methylene blue",
+          "evidence_id": "R2:m2",
+          "locator": {
+            "doc": "D2",
+            "block_id": "b0001",
+            "page": 1,
+            "section": "",
+            "char_start": 71,
+            "char_end": 90
+          }
+        }
+      ],
+      "relevance": "high",
+      "score": 0.95,
+      "decision": "include",
+      "rationale": "Published full English translation of the Portuguese original (explicit translation_of=V1); attribution preserved; counted within the same work W1, not as a new work.",
+      "back_translation": {
+        "performed": false,
+        "back_translation": "",
+        "verdict": "not_needed",
+        "note": "Matched terms are high-confidence parallel-text equivalents."
+      },
+      "risk_terms": [],
+      "missing_fields": [],
+      "notes": ""
+    },
+    {
+      "result_id": "R3",
+      "question_id": "Q2",
+      "view_id": "V3",
+      "work_id": "W2",
+      "title": "Antimicrobial photodynamic therapy of oral biofilms: a synthetic in vitro study",
+      "title_translation": "Terapia fotodinâmica antimicrobiana de biofilmes orais: um estudo in vitro sintético",
+      "authors": "Nguyen C, Patel D",
+      "year": 2021,
+      "doi": "10.5555/synth.en.0002",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Synthetic Journal of Oral Microbiology",
+      "source_locator": "case.json#views[2]",
+      "url": "https://example.org/synth/en/0002",
+      "language_of_metadata": "en",
+      "language_of_body": "en",
+      "version": "original",
+      "is_original": true,
+      "attribution": "Original article, Synthetic Journal of Oral Microbiology (Nguyen & Patel, 2021)",
+      "match_terms": [
+        {
+          "term": "antimicrobial photodynamic therapy",
+          "lang": "en",
+          "where": "title",
+          "quote": "Antimicrobial photodynamic therapy of oral biofilms",
+          "evidence_id": "R3:m1",
+          "locator": {
+            "doc": "D3",
+            "block_id": "b0001",
+            "page": 1,
+            "section": "",
+            "char_start": 16,
+            "char_end": 67
+          }
+        },
+        {
+          "term": "oral biofilms",
+          "lang": "en",
+          "where": "title",
+          "quote": "oral biofilms",
+          "evidence_id": "R3:m2",
+          "locator": {
+            "doc": "D3",
+            "block_id": "b0001",
+            "page": 1,
+            "section": "",
+            "char_start": 54,
+            "char_end": 67
+          }
+        },
+        {
+          "term": "photodynamic therapy",
+          "lang": "en",
+          "where": "title",
+          "quote": "photodynamic therapy",
+          "evidence_id": "R3:m3",
+          "locator": {
+            "doc": "D3",
+            "block_id": "b0001",
+            "page": 1,
+            "section": "",
+            "char_start": 30,
+            "char_end": 50
+          }
+        }
+      ],
+      "relevance": "high",
+      "score": 1.0,
+      "decision": "include",
+      "rationale": "English original full text; known-item title/DOI match; the broader query term 'photodynamic therapy' is documented and back-translation-checked.",
+      "back_translation": {
+        "performed": true,
+        "back_translation": "terapia fotodinâmica",
+        "verdict": "same_meaning",
+        "note": "Broader term 'photodynamic therapy' back-translates to 'terapia fotodinâmica'; same domain meaning confirmed; the result is anchored by the exact title match 'Antimicrobial photodynamic therapy of oral biofilms'."
+      },
+      "risk_terms": [
+        {
+          "term": "photodynamic therapy",
+          "type": "broader",
+          "confidence": "medium",
+          "semantic_risk": "medium"
+        }
+      ],
+      "missing_fields": [],
+      "notes": ""
+    },
+    {
+      "result_id": "R4",
+      "question_id": "Q2",
+      "view_id": "V4",
+      "work_id": "W2",
+      "title": "Terapia fotodinâmica antimicrobiana de biofilmes orais: um estudo in vitro sintético (resumo em português)",
+      "title_translation": "Antimicrobial photodynamic therapy of oral biofilms: a synthetic in vitro study (Portuguese abstract)",
+      "authors": "Nguyen C, Patel D",
+      "year": 2021,
+      "doi": "10.5555/synth.pt.0002",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Synthetic Journal of Oral Microbiology (resumo traduzido)",
+      "source_locator": "case.json#views[3]",
+      "url": "https://example.org/synth/pt/0002",
+      "language_of_metadata": "pt",
+      "language_of_body": "pt",
+      "version": "abstract_only",
+      "is_original": false,
+      "attribution": "Resumo traduzido do artigo original de Nguyen & Patel (2021)",
+      "match_terms": [
+        {
+          "term": "terapia fotodinâmica antimicrobiana",
+          "lang": "pt",
+          "where": "title",
+          "quote": "Terapia fotodinâmica antimicrobiana de biofilmes orais",
+          "evidence_id": "R4:m1",
+          "locator": {
+            "doc": "D4",
+            "block_id": "b0001",
+            "page": 1,
+            "section": "",
+            "char_start": 16,
+            "char_end": 70
+          }
+        },
+        {
+          "term": "azul de metileno",
+          "lang": "pt",
+          "where": "abstract",
+          "quote": "O azul de metileno foi usado como fotossensibilizador",
+          "evidence_id": "R4:m2",
+          "locator": {
+            "doc": "D4",
+            "block_id": "b0001",
+            "page": 1,
+            "section": "",
+            "char_start": 576,
+            "char_end": 629
+          }
+        }
+      ],
+      "relevance": "high",
+      "score": 0.9,
+      "decision": "include",
+      "rationale": "Portuguese abstract-only translation of the English original (explicit translation_of=V3 and abstract_only flag); included as the requested Portuguese view but evidence is limited to the abstract.",
+      "back_translation": {
+        "performed": false,
+        "back_translation": "",
+        "verdict": "not_needed",
+        "note": "Source-language Portuguese terms matched directly."
+      },
+      "risk_terms": [],
+      "missing_fields": [
+        "full_text"
+      ],
+      "notes": "abstract-only view; conduct/design details not available here."
+    },
+    {
+      "result_id": "R5",
+      "question_id": "Q3",
+      "view_id": "V5",
+      "work_id": "W3",
+      "title": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms (synthetic example)",
+      "title_translation": "Inativação fotodinâmica mediada por azul de metileno de biofilmes orais multiespécies (exemplo sintético)",
+      "authors": "Garcia E, Kim F",
+      "year": 2020,
+      "doi": "10.5555/synth.en.0003",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Synthetic Biofilm Letters",
+      "source_locator": "case.json#views[4]",
+      "url": "https://example.org/synth/en/0003",
+      "language_of_metadata": "en",
+      "language_of_body": "en",
+      "version": "original",
+      "is_original": true,
+      "attribution": "Original article, Synthetic Biofilm Letters (Garcia & Kim, 2020)",
+      "match_terms": [
+        {
+          "term": "photodynamic inactivation",
+          "lang": "en",
+          "where": "title",
+          "quote": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms",
+          "evidence_id": "R5:m1",
+          "locator": {
+            "doc": "D5",
+            "block_id": "b0001",
+            "page": 1,
+            "section": "",
+            "char_start": 16,
+            "char_end": 95
+          }
+        },
+        {
+          "term": "methylene blue",
+          "lang": "en",
+          "where": "title",
+          "quote": "Methylene blue-mediated photodynamic inactivation",
+          "evidence_id": "R5:m2",
+          "locator": {
+            "doc": "D5",
+            "block_id": "b0001",
+            "page": 1,
+            "section": "",
+            "char_start": 16,
+            "char_end": 65
+          }
+        }
+      ],
+      "relevance": "high",
+      "score": 1.0,
+      "decision": "include",
+      "rationale": "English original full text; title/DOI match the known-item hint; duplicate view V6 belongs to the same work and is merged.",
+      "back_translation": {
+        "performed": false,
+        "back_translation": "",
+        "verdict": "not_needed",
+        "note": "High-confidence parallel-text equivalents matched in the title."
+      },
+      "risk_terms": [],
+      "missing_fields": [],
+      "notes": ""
+    },
+    {
+      "result_id": "R6",
+      "question_id": "Q3",
+      "view_id": "V6",
+      "work_id": "W3",
+      "title": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms (synthetic example)",
+      "title_translation": "",
+      "authors": "Garcia E, Kim F",
+      "year": 2020,
+      "doi": "10.5555/synth.en.0003",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Synthetic Biofilm Letters (duplicate record in aggregator)",
+      "source_locator": "case.json#views[5]",
+      "url": "https://example.org/synth/en/0003",
+      "language_of_metadata": "en",
+      "language_of_body": "en",
+      "version": "duplicate",
+      "is_original": false,
+      "attribution": "Original article, Synthetic Biofilm Letters (Garcia & Kim, 2020); duplicate record",
+      "match_terms": [],
+      "relevance": "low",
+      "score": 1.0,
+      "decision": "exclude",
+      "rationale": "Explicit duplicate record of V5 (same DOI 10.5555/synth.en.0003, is_duplicate=true, duplicate_of=V5); merged into work W3 and not counted as a separate answer.",
+      "back_translation": {
+        "performed": false,
+        "back_translation": "",
+        "verdict": "not_needed",
+        "note": ""
+      },
+      "risk_terms": [],
+      "missing_fields": [],
+      "notes": ""
+    },
+    {
+      "result_id": "R7",
+      "question_id": "Q1",
+      "view_id": "V4",
+      "work_id": "W2",
+      "title": "Terapia fotodinâmica antimicrobiana de biofilmes orais: um estudo in vitro sintético (resumo em português)",
+      "title_translation": "",
+      "authors": "Nguyen C, Patel D",
+      "year": 2021,
+      "doi": "10.5555/synth.pt.0002",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Synthetic Journal of Oral Microbiology (resumo traduzido)",
+      "source_locator": "case.json#views[3]",
+      "url": "https://example.org/synth/pt/0002",
+      "language_of_metadata": "pt",
+      "language_of_body": "pt",
+      "version": "abstract_only",
+      "is_original": false,
+      "attribution": "Resumo traduzido do artigo original de Nguyen & Patel (2021)",
+      "match_terms": [
+        {
+          "term": "terapia fotodinâmica antimicrobiana",
+          "lang": "pt",
+          "where": "title",
+          "quote": "Terapia fotodinâmica antimicrobiana de biofilmes orais",
+          "evidence_id": "R7:m1",
+          "locator": {
+            "doc": "D4",
+            "block_id": "b0001",
+            "page": 1,
+            "section": "",
+            "char_start": 16,
+            "char_end": 70
+          }
+        }
+      ],
+      "relevance": "low",
+      "score": 0.55,
+      "decision": "exclude",
+      "rationale": "Lexical overlap on Portuguese query terms but this is the Portuguese abstract of a different work (W2, oral biofilms, Nguyen & Patel), not the Candida albicans known item asked in Q1; excluded as query-drift false positive.",
+      "back_translation": {
+        "performed": false,
+        "back_translation": "",
+        "verdict": "not_needed",
+        "note": ""
+      },
+      "risk_terms": [],
+      "missing_fields": [
+        "full_text"
+      ],
+      "notes": ""
+    }
+  ],
+  "coverage": {
+    "computed": {
+      "views_total": 6,
+      "unique_works": 3,
+      "duplicate_views": 1,
+      "results_total": 7,
+      "results_included": 5,
+      "included_unique_works": 3,
+      "questions": {
+        "Q1": {
+          "target_languages": [
+            "en"
+          ],
+          "languages_with_included_results": [
+            "en",
+            "pt"
+          ],
+          "missing_languages": []
+        },
+        "Q2": {
+          "target_languages": [
+            "pt"
+          ],
+          "languages_with_included_results": [
+            "en",
+            "pt"
+          ],
+          "missing_languages": []
+        },
+        "Q3": {
+          "target_languages": [
+            "en"
+          ],
+          "languages_with_included_results": [
+            "en"
+          ],
+          "missing_languages": []
+        }
+      }
+    },
+    "complete": true,
+    "views_total": 6,
+    "unique_works": 3,
+    "duplicate_views": 1
+  },
+  "computed_coverage": {
+    "views_total": 6,
+    "unique_works": 3,
+    "duplicate_views": 1,
+    "results_total": 7,
+    "results_included": 5,
+    "included_unique_works": 3,
+    "questions": {
+      "Q1": {
+        "target_languages": [
+          "en"
+        ],
+        "languages_with_included_results": [
+          "en",
+          "pt"
+        ],
+        "missing_languages": []
+      },
+      "Q2": {
+        "target_languages": [
+          "pt"
+        ],
+        "languages_with_included_results": [
+          "en",
+          "pt"
+        ],
+        "missing_languages": []
+      },
+      "Q3": {
+        "target_languages": [
+          "en"
+        ],
+        "languages_with_included_results": [
+          "en"
+        ],
+        "missing_languages": []
+      }
+    }
+  },
+  "gaps": [],
+  "limits": [
+    "Only the organizer-local corpus of 6 views (3 works) was searched; no live remote coverage, no unseen-language coverage, and no claim of latest publication or global novelty.",
+    "Language/version labels rely on provided metadata plus heuristic detection; spot-check before external reuse.",
+    "Synthetic self-check example; not a formal case result."
+  ],
+  "notes": "Synthetic example run; all identifiers, titles and texts are fictional.",
+  "summary": {
+    "views_total": 6,
+    "unique_works": 3,
+    "results_total": 7,
+    "results_included": 5,
+    "included_unique_works": 3,
+    "duplicate_views_merged": 1,
+    "questions": {
+      "Q1": "answered",
+      "Q2": "answered",
+      "Q3": "answered"
+    },
+    "missing_target_languages": {},
+    "gaps": 0,
+    "backtranslation_performed": 1,
+    "backtranslation_different_meaning": 0
+  },
+  "sources": [
+    {
+      "id": "D1",
+      "path": "case.json#$.views[0]",
+      "role": "inline",
+      "chars": 1074,
+      "sha256": "5093f2088f68992ebf2cefa094d0846b20e61e4b33904172a6a5dcd240eaa744"
+    },
+    {
+      "id": "D2",
+      "path": "case.json#$.views[1]",
+      "role": "inline",
+      "chars": 1091,
+      "sha256": "b7a223be43c9f37d5da0189a7aea5fc0b5bd05dfeb738421065be2bb6bca5e1b"
+    },
+    {
+      "id": "D3",
+      "path": "case.json#$.views[2]",
+      "role": "inline",
+      "chars": 915,
+      "sha256": "e339513cf57799ce0e6bdc98030f1c97436a40e8049c65d6692d31877589344b"
+    },
+    {
+      "id": "D4",
+      "path": "case.json#$.views[3]",
+      "role": "inline",
+      "chars": 733,
+      "sha256": "88eefbb43ff310769a9ff2f73123842edfa20d6523f928bfcd7d4fa73aee7f15"
+    },
+    {
+      "id": "D5",
+      "path": "case.json#$.views[4]",
+      "role": "inline",
+      "chars": 894,
+      "sha256": "d9aeebd79b67f2f544c904e8155172a06a24ed0a23763414a71caf88caa53969"
+    },
+    {
+      "id": "D6",
+      "path": "case.json#$.views[5]",
+      "role": "inline",
+      "chars": 963,
+      "sha256": "a0b18708474fef4e6d2d96d13bbdba99c251a551bf9697c8e2c765bddae1cec2"
+    }
+  ],
+  "version_map_ref": "version_map.json",
+  "evidence_ref": "evidence.json"
+}

@@ -1,0 +1,120 @@
+{
+  "case_id": "SELF-XLING-01",
+  "note": "Synthetic, self-authored example case for cross-lingual known-item retrieval: 3 fictional works x 2 views (6 views), fictional 10.5555 DOIs. NOT a formal hidden case and NOT a prepared answer.",
+  "task": "For each explicit bidirectional known-item research question, build a term table (with translation provenance and back-translations), generate per-language queries, retrieve the correct views, label language of body and metadata and version (original/translation/abstract_only/duplicate), preserve source/DOI/attribution, merge duplicate views so each work is counted once, and explain gaps without claiming live coverage.",
+  "research_questions": [
+    {
+      "question_id": "Q1",
+      "question": "Encontre o artigo original em português e a tradução completa publicada em inglês sobre a inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno.",
+      "source_language": "pt",
+      "target_languages": ["en"],
+      "known_item_hints": {
+        "title": "Inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno",
+        "doi": "10.5555/synth.pt.0001"
+      }
+    },
+    {
+      "question_id": "Q2",
+      "question": "Find the English-language original study and its Portuguese abstract-only version on antimicrobial photodynamic therapy of oral biofilms.",
+      "source_language": "en",
+      "target_languages": ["pt"],
+      "known_item_hints": {
+        "title": "Antimicrobial photodynamic therapy of oral biofilms",
+        "doi": "10.5555/synth.en.0002"
+      }
+    },
+    {
+      "question_id": "Q3",
+      "question": "Localize o estudo original em inglês e a cópia duplicada sobre a inativação fotodinâmica mediada por azul de metileno de biofilmes orais multiespécies.",
+      "source_language": "pt",
+      "target_languages": ["en"],
+      "known_item_hints": {
+        "title": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms",
+        "doi": "10.5555/synth.en.0003"
+      }
+    }
+  ],
+  "output_contract": {
+    "term_table": "term_table.json",
+    "queries": "queries.json",
+    "version_map": "version_map.json",
+    "candidates": "candidates.json",
+    "backtranslation_checks": "backtranslation_checks.json",
+    "evidence": "evidence.json",
+    "report": "search_report.md"
+  },
+  "views": [
+    {
+      "view_id": "V1", "record_id": "V1",
+      "title": "Inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno: um estudo in vitro sintético",
+      "authors": "Silva A, Costa B", "year": 2022,
+      "doi": "10.5555/synth.pt.0001",
+      "source": "Revista Sintética de Microbiologia",
+      "url": "https://example.org/synth/pt/0001",
+      "language": "pt", "body_language": "pt", "metadata_language": "pt",
+      "version": "original",
+      "attribution": "Artigo original, Revista Sintética de Microbiologia (Silva & Costa, 2022)",
+      "text": "Resumo\n\nA inativação fotodinâmica de biofilmes de Candida albicans foi avaliada usando azul de metileno como fotossensibilizador e luz vermelha. A terapia fotodinâmica antimicrobiana reduziu os biofilmes de Candida albicans no modelo in vitro sintético.\n\nMétodos\n\nBiofilmes de Candida albicans foram cultivados por 24 h e tratados com azul de metileno (100 µM) e luz vermelha (660 nm, 30 J/cm²). A viabilidade celular foi medida por contagem de unidades formadoras de colônias.\n\nResultados\n\nA terapia fotodinâmica antimicrobiana com azul de metileno reduziu a viabilidade de biofilmes de Candida albicans em 3 log10 (sintético)."
+    },
+    {
+      "view_id": "V2", "record_id": "V2",
+      "title": "Photodynamic inactivation of Candida albicans biofilms with methylene blue: a synthetic English translation of Silva & Costa (2022)",
+      "authors": "Silva A, Costa B", "year": 2022,
+      "doi": "10.5555/synth.en.0001",
+      "source": "Synthetic Journal of Photobiology (publisher translation)",
+      "url": "https://example.org/synth/en/0001",
+      "language": "en", "body_language": "en", "metadata_language": "en",
+      "version": "translation", "translation_of": "V1",
+      "attribution": "Publisher full translation of Silva & Costa (2022), Revista Sintética de Microbiologia",
+      "text": "Abstract\n\nPhotodynamic inactivation of Candida albicans biofilms was evaluated using methylene blue as the photosensitizer and red light. Antimicrobial photodynamic therapy reduced Candida albicans biofilms in this synthetic in vitro model.\n\nMethods\n\nCandida albicans biofilms were grown for 24 h and treated with methylene blue (100 µM) and red light (660 nm, 30 J/cm²). Viability was measured by colony-forming unit counting.\n\nResults\n\nAntimicrobial photodynamic therapy with methylene blue reduced the viability of Candida albicans biofilms by 3 log10 (synthetic)."
+    },
+    {
+      "view_id": "V3", "record_id": "V3",
+      "title": "Antimicrobial photodynamic therapy of oral biofilms: a synthetic in vitro study",
+      "authors": "Nguyen C, Patel D", "year": 2021,
+      "doi": "10.5555/synth.en.0002",
+      "source": "Synthetic Journal of Oral Microbiology",
+      "url": "https://example.org/synth/en/0002",
+      "language": "en", "body_language": "en", "metadata_language": "en",
+      "version": "original",
+      "attribution": "Original article, Synthetic Journal of Oral Microbiology (Nguyen & Patel, 2021)",
+      "text": "Abstract\n\nAntimicrobial photodynamic therapy of oral biofilms was tested with a synthetic photosensitizer and a red light source. Photodynamic therapy reduced multispecies oral biofilms in the in vitro model.\n\nMethods\n\nOral biofilms were grown on synthetic hydroxyapatite discs and treated with the photosensitizer followed by light irradiation. Biofilm viability and biomass were measured.\n\nResults\n\nAntimicrobial photodynamic therapy reduced oral biofilm viability in the synthetic model."
+    },
+    {
+      "view_id": "V4", "record_id": "V4",
+      "title": "Terapia fotodinâmica antimicrobiana de biofilmes orais: um estudo in vitro sintético (resumo em português)",
+      "authors": "Nguyen C, Patel D", "year": 2021,
+      "doi": "10.5555/synth.pt.0002",
+      "source": "Synthetic Journal of Oral Microbiology (resumo traduzido)",
+      "url": "https://example.org/synth/pt/0002",
+      "language": "pt", "body_language": "pt", "metadata_language": "pt",
+      "version": "abstract_only", "abstract_only": true, "translation_of": "V3",
+      "attribution": "Resumo traduzido do artigo original de Nguyen & Patel (2021)",
+      "abstract": "A terapia fotodinâmica antimicrobiana (aPDT) foi avaliada em biofilmes orais multiespécies. O azul de metileno foi usado como fotossensibilizador e a luz vermelha como fonte de ativação. Os resultados sintéticos mostraram redução de biofilmes orais."
+    },
+    {
+      "view_id": "V5", "record_id": "V5",
+      "title": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms (synthetic example)",
+      "authors": "Garcia E, Kim F", "year": 2020,
+      "doi": "10.5555/synth.en.0003",
+      "source": "Synthetic Biofilm Letters",
+      "url": "https://example.org/synth/en/0003",
+      "language": "en", "body_language": "en", "metadata_language": "en",
+      "version": "original",
+      "attribution": "Original article, Synthetic Biofilm Letters (Garcia & Kim, 2020)",
+      "text": "Abstract\n\nMethylene blue-mediated photodynamic inactivation of multispecies oral biofilms was evaluated in a synthetic model. The photosensitizer was activated with red light and reduced biofilm viability.\n\nMethods\n\nMultispecies oral biofilms were grown on synthetic surfaces and exposed to methylene blue and red light. Viability was measured after treatment.\n\nResults\n\nMethylene blue-mediated photodynamic inactivation reduced multispecies oral biofilms in the synthetic model."
+    },
+    {
+      "view_id": "V6", "record_id": "V6",
+      "title": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms (synthetic example)",
+      "authors": "Garcia E, Kim F", "year": 2020,
+      "doi": "10.5555/synth.en.0003",
+      "source": "Synthetic Biofilm Letters (duplicate record in aggregator)",
+      "url": "https://example.org/synth/en/0003",
+      "language": "en", "body_language": "en", "metadata_language": "en",
+      "version": "duplicate", "is_duplicate": true, "duplicate_of": "V5",
+      "attribution": "Original article, Synthetic Biofilm Letters (Garcia & Kim, 2020); duplicate record",
+      "text": "Abstract\n\nMethylene blue-mediated photodynamic inactivation of multispecies oral biofilms was evaluated in a synthetic model. The photosensitizer was activated with red light and reduced biofilm viability.\n\nMethods\n\nMultispecies oral biofilms were grown on synthetic surfaces and exposed to methylene blue and red light. Viability was measured after treatment.\n\nResults\n\nMethylene blue-mediated photodynamic inactivation reduced multispecies oral biofilms in the synthetic model."
+    }
+  ]
+}

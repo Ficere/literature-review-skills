@@ -1,0 +1,343 @@
+{
+  "generated_at": "2026-12-19T00:11:16Z",
+  "case_id": "SELF-XLING-01",
+  "questions": [
+    {
+      "question_id": "Q1",
+      "question": "Encontre o artigo original em português e a tradução completa publicada em inglês sobre a inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno.",
+      "source_language": "pt",
+      "target_languages": [
+        "en"
+      ],
+      "known_item_hints": {
+        "title": "Inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno",
+        "doi": "10.5555/synth.pt.0001"
+      },
+      "schema_path": "$.research_questions[0]",
+      "interpretation": ""
+    },
+    {
+      "question_id": "Q2",
+      "question": "Find the English-language original study and its Portuguese abstract-only version on antimicrobial photodynamic therapy of oral biofilms.",
+      "source_language": "en",
+      "target_languages": [
+        "pt"
+      ],
+      "known_item_hints": {
+        "title": "Antimicrobial photodynamic therapy of oral biofilms",
+        "doi": "10.5555/synth.en.0002"
+      },
+      "schema_path": "$.research_questions[1]",
+      "interpretation": ""
+    },
+    {
+      "question_id": "Q3",
+      "question": "Localize o estudo original em inglês e a cópia duplicada sobre a inativação fotodinâmica mediada por azul de metileno de biofilmes orais multiespécies.",
+      "source_language": "pt",
+      "target_languages": [
+        "en"
+      ],
+      "known_item_hints": {
+        "title": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms",
+        "doi": "10.5555/synth.en.0003"
+      },
+      "schema_path": "$.research_questions[2]",
+      "interpretation": ""
+    }
+  ],
+  "concepts": [
+    {
+      "concept_id": "C1",
+      "source_term": "inativação fotodinâmica",
+      "source_language": "pt",
+      "aliases": [
+        "fotodinâmica"
+      ],
+      "translations": {
+        "en": [
+          {
+            "term": "photodynamic inactivation",
+            "type": "exact",
+            "provenance": "provided_parallel_text",
+            "confidence": "high",
+            "back_translation": "inativação fotodinâmica",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": "parallel title/abstract of the publisher translation V2"
+          },
+          {
+            "term": "photodynamic therapy",
+            "type": "broader",
+            "provenance": "dictionary",
+            "confidence": "medium",
+            "back_translation": "terapia fotodinâmica",
+            "semantic_risk": "medium",
+            "translation_service": "",
+            "translation_version": "",
+            "note": "broader umbrella term; used only as an expansion and checked by back-translation"
+          }
+        ]
+      },
+      "false_friends": [
+        {
+          "term": "inactivation photodynamic",
+          "language": "en",
+          "why_not": "word-for-word calque; English literature uses 'photodynamic inactivation'"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "concept_id": "C2",
+      "source_term": "biofilme",
+      "source_language": "pt",
+      "aliases": [
+        "biofilmes"
+      ],
+      "translations": {
+        "en": [
+          {
+            "term": "biofilm",
+            "type": "exact",
+            "provenance": "provided_parallel_text",
+            "confidence": "high",
+            "back_translation": "biofilme",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": ""
+          },
+          {
+            "term": "biofilms",
+            "type": "exact",
+            "provenance": "provided_parallel_text",
+            "confidence": "high",
+            "back_translation": "biofilmes",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": ""
+          }
+        ]
+      },
+      "false_friends": [],
+      "note": ""
+    },
+    {
+      "concept_id": "C3",
+      "source_term": "Candida albicans",
+      "source_language": "pt",
+      "aliases": [
+        "C. albicans"
+      ],
+      "translations": {
+        "en": [
+          {
+            "term": "Candida albicans",
+            "type": "exact",
+            "provenance": "provided_parallel_text",
+            "confidence": "high",
+            "back_translation": "Candida albicans",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": "binomial name is unchanged across languages"
+          },
+          {
+            "term": "C. albicans",
+            "type": "abbreviation",
+            "provenance": "provided_parallel_text",
+            "confidence": "high",
+            "back_translation": "Candida albicans",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": ""
+          }
+        ]
+      },
+      "false_friends": [],
+      "note": ""
+    },
+    {
+      "concept_id": "C4",
+      "source_term": "azul de metileno",
+      "source_language": "pt",
+      "aliases": [],
+      "translations": {
+        "en": [
+          {
+            "term": "methylene blue",
+            "type": "exact",
+            "provenance": "provided_parallel_text",
+            "confidence": "high",
+            "back_translation": "azul de metileno",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": ""
+          },
+          {
+            "term": "methylthioninium chloride",
+            "type": "near_synonym",
+            "provenance": "dictionary",
+            "confidence": "medium",
+            "back_translation": "cloreto de metiltionínio",
+            "semantic_risk": "medium",
+            "translation_service": "",
+            "translation_version": "",
+            "note": ""
+          }
+        ]
+      },
+      "false_friends": [
+        {
+          "term": "methyl blue",
+          "language": "en",
+          "why_not": "different dye (acid blue 93), not methylene blue; would cause false positives"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "concept_id": "C5",
+      "source_term": "terapia fotodinâmica antimicrobiana",
+      "source_language": "pt",
+      "aliases": [
+        "terapia fotodinâmica"
+      ],
+      "translations": {
+        "en": [
+          {
+            "term": "antimicrobial photodynamic therapy",
+            "type": "exact",
+            "provenance": "provided_parallel_text",
+            "confidence": "high",
+            "back_translation": "terapia fotodinâmica antimicrobiana",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": ""
+          },
+          {
+            "term": "aPDT",
+            "type": "abbreviation",
+            "provenance": "provided_parallel_text",
+            "confidence": "high",
+            "back_translation": "terapia fotodinâmica antimicrobiana",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": ""
+          },
+          {
+            "term": "antimicrobial photodynamic inactivation",
+            "type": "near_synonym",
+            "provenance": "dictionary",
+            "confidence": "medium",
+            "back_translation": "inativação fotodinâmica antimicrobiana",
+            "semantic_risk": "medium",
+            "translation_service": "",
+            "translation_version": "",
+            "note": ""
+          }
+        ]
+      },
+      "false_friends": [],
+      "note": ""
+    },
+    {
+      "concept_id": "C6",
+      "source_term": "fotossensibilizador",
+      "source_language": "pt",
+      "aliases": [
+        "fotossensibilizadores"
+      ],
+      "translations": {
+        "en": [
+          {
+            "term": "photosensitizer",
+            "type": "exact",
+            "provenance": "provided_parallel_text",
+            "confidence": "high",
+            "back_translation": "fotossensibilizador",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": ""
+          },
+          {
+            "term": "photosensitiser",
+            "type": "exact",
+            "provenance": "dictionary",
+            "confidence": "medium",
+            "back_translation": "fotossensibilizador",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": "British spelling variant"
+          }
+        ]
+      },
+      "false_friends": [
+        {
+          "term": "photosynthesis",
+          "language": "en",
+          "why_not": "look-alike of 'fotossíntese'; unrelated process, would retrieve plant papers"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "concept_id": "C7",
+      "source_term": "biofilmes orais",
+      "source_language": "pt",
+      "aliases": [
+        "biofilme oral",
+        "biofilme oral multiespécies"
+      ],
+      "translations": {
+        "en": [
+          {
+            "term": "oral biofilms",
+            "type": "exact",
+            "provenance": "provided_parallel_text",
+            "confidence": "high",
+            "back_translation": "biofilmes orais",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": ""
+          },
+          {
+            "term": "oral biofilm",
+            "type": "exact",
+            "provenance": "provided_parallel_text",
+            "confidence": "high",
+            "back_translation": "biofilme oral",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": ""
+          },
+          {
+            "term": "multispecies oral biofilms",
+            "type": "near_synonym",
+            "provenance": "provided_parallel_text",
+            "confidence": "medium",
+            "back_translation": "biofilmes orais multiespécies",
+            "semantic_risk": "low",
+            "translation_service": "",
+            "translation_version": "",
+            "note": ""
+          }
+        ]
+      },
+      "false_friends": [],
+      "note": ""
+    }
+  ],
+  "gaps": [],
+  "notes": "Synthetic term table for self-check; translations are taken from the synthetic parallel views or declared dictionary knowledge."
+}

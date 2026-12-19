@@ -1,0 +1,30 @@
+{
+  "case_id": "<CASE_ID>",
+  "questions": [
+    {"question_id": "Q1", "question": "<问题文本（可留空由 case 回填）>", "source_language": "pt",
+     "target_languages": ["en"], "known_item_hints": {"title": "<线索标题>", "doi": "<线索 DOI>"}}
+  ],
+  "concepts": [
+    {
+      "concept_id": "C1", "source_term": "<源语言术语>", "source_language": "pt",
+      "aliases": ["<同义/缩写/复数>"],
+      "translations": {
+        "en": [
+          {"term": "<目标语言术语>", "type": "exact|near_synonym|abbreviation|transliteration|broader|narrower|literal|other",
+           "provenance": "provided_glossary|provided_parallel_text|dictionary|agent_knowledge|mt_service",
+           "confidence": "high|medium|low", "back_translation": "<回译（低置信度/高风险必填）>",
+           "semantic_risk": "low|medium|high",
+           "translation_service": "<mt_service 必填>", "translation_version": "<mt_service 必填>",
+           "note": "<出处/说明>"}
+        ]
+      },
+      "false_friends": [
+        {"term": "<近形/直译但不是译法>", "language": "en", "why_not": "<为什么不是翻译>"}
+      ]
+    }
+  ],
+  "gaps": [
+    {"question_id": "Q2", "language": "pt", "concept_id": "C1", "reason": "<没有可靠译法/未提供术语>"}
+  ],
+  "notes": ""
+}

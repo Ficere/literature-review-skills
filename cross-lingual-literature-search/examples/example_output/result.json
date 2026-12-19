@@ -1,0 +1,114 @@
+{
+  "case_id": "SELF-XLING-01",
+  "status": "ok",
+  "skill": "cross-lingual-literature-search",
+  "skill_version": "1.0.0",
+  "output_files": {
+    "term_table": "term_table.json",
+    "queries": "queries.json",
+    "version_map": "version_map.json",
+    "candidates": "candidates.json",
+    "backtranslation_checks": "backtranslation_checks.json",
+    "evidence": "evidence.json",
+    "report": "search_report.md"
+  },
+  "summary": {
+    "views_total": 6,
+    "unique_works": 3,
+    "results_total": 7,
+    "results_included": 5,
+    "included_unique_works": 3,
+    "duplicate_views_merged": 1,
+    "questions": {
+      "Q1": "answered",
+      "Q2": "answered",
+      "Q3": "answered"
+    },
+    "missing_target_languages": {},
+    "gaps": 0,
+    "backtranslation_performed": 1,
+    "backtranslation_different_meaning": 0
+  },
+  "sources": [
+    {
+      "id": "D1",
+      "path": "case.json#$.views[0]",
+      "role": "inline",
+      "chars": 1074,
+      "sha256": "5093f2088f68992ebf2cefa094d0846b20e61e4b33904172a6a5dcd240eaa744"
+    },
+    {
+      "id": "D2",
+      "path": "case.json#$.views[1]",
+      "role": "inline",
+      "chars": 1091,
+      "sha256": "b7a223be43c9f37d5da0189a7aea5fc0b5bd05dfeb738421065be2bb6bca5e1b"
+    },
+    {
+      "id": "D3",
+      "path": "case.json#$.views[2]",
+      "role": "inline",
+      "chars": 915,
+      "sha256": "e339513cf57799ce0e6bdc98030f1c97436a40e8049c65d6692d31877589344b"
+    },
+    {
+      "id": "D4",
+      "path": "case.json#$.views[3]",
+      "role": "inline",
+      "chars": 733,
+      "sha256": "88eefbb43ff310769a9ff2f73123842edfa20d6523f928bfcd7d4fa73aee7f15"
+    },
+    {
+      "id": "D5",
+      "path": "case.json#$.views[4]",
+      "role": "inline",
+      "chars": 894,
+      "sha256": "d9aeebd79b67f2f544c904e8155172a06a24ed0a23763414a71caf88caa53969"
+    },
+    {
+      "id": "D6",
+      "path": "case.json#$.views[5]",
+      "role": "inline",
+      "chars": 963,
+      "sha256": "a0b18708474fef4e6d2d96d13bbdba99c251a551bf9697c8e2c765bddae1cec2"
+    }
+  ],
+  "uncertainty": [
+    "Only the organizer-local corpus of 6 views (3 works) was searched; no live remote coverage, no unseen-language coverage, and no claim of latest publication or global novelty.",
+    "Language/version labels rely on provided metadata plus heuristic detection; spot-check before external reuse.",
+    "Synthetic self-check example; not a formal case result."
+  ],
+  "change_records": [
+    {
+      "at": "2026-12-19T00:11:16Z",
+      "change": "initial assembly",
+      "reason": "assembled from work/candidates.validated.json + term_table + queries + version_map"
+    }
+  ],
+  "run": {
+    "generated_at": "2026-12-19T00:11:16Z",
+    "python": "3.14.6",
+    "input_dir": "work/_selfcheck/case",
+    "work_dir": "work/_selfcheck/work",
+    "output_dir": "work/_selfcheck/output",
+    "scripts": [
+      "probe_env.py",
+      "discover_input.py",
+      "extract_docs.py",
+      "build_views.py",
+      "version_map.py",
+      "build_queries.py",
+      "corpus_search.py",
+      "validate_results.py",
+      "assemble_outputs.py",
+      "validate_outputs.py"
+    ]
+  },
+  "term_table": "term_table.json",
+  "queries": "queries.json",
+  "version_map": "version_map.json",
+  "candidates": "candidates.json",
+  "backtranslation_checks": "backtranslation_checks.json",
+  "evidence": "evidence.json",
+  "report": "search_report.md"
+}

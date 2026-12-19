@@ -1,0 +1,345 @@
+{
+  "generated_at": "2026-12-19T00:11:16Z",
+  "source": "candidates.json match_terms + positions",
+  "items": [
+    {
+      "evidence_id": "R1:m1",
+      "result_id": "R1",
+      "view_id": "V1",
+      "doc_id": "D1",
+      "kind": "quote",
+      "term": "inativação fotodinâmica",
+      "quote": "Inativação fotodinâmica de biofilmes de Candida albicans com azul de metileno",
+      "status": "verbatim",
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 16,
+        "char_end": 93
+      },
+      "spans": [
+        {
+          "char_start": 16,
+          "char_end": 93,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ]
+    },
+    {
+      "evidence_id": "R1:m2",
+      "result_id": "R1",
+      "view_id": "V1",
+      "doc_id": "D1",
+      "kind": "quote",
+      "term": "biofilme",
+      "quote": "biofilmes de Candida albicans",
+      "status": "verbatim",
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 43,
+        "char_end": 72
+      },
+      "spans": [
+        {
+          "char_start": 43,
+          "char_end": 72,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ]
+    },
+    {
+      "evidence_id": "R2:m1",
+      "result_id": "R2",
+      "view_id": "V2",
+      "doc_id": "D2",
+      "kind": "quote",
+      "term": "photodynamic inactivation",
+      "quote": "Photodynamic inactivation of Candida albicans biofilms with methylene blue",
+      "status": "verbatim",
+      "locator": {
+        "doc": "D2",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 16,
+        "char_end": 90
+      },
+      "spans": [
+        {
+          "char_start": 16,
+          "char_end": 90,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ]
+    },
+    {
+      "evidence_id": "R2:m2",
+      "result_id": "R2",
+      "view_id": "V2",
+      "doc_id": "D2",
+      "kind": "quote",
+      "term": "methylene blue",
+      "quote": "with methylene blue",
+      "status": "verbatim",
+      "locator": {
+        "doc": "D2",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 71,
+        "char_end": 90
+      },
+      "spans": [
+        {
+          "char_start": 71,
+          "char_end": 90,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ]
+    },
+    {
+      "evidence_id": "R3:m1",
+      "result_id": "R3",
+      "view_id": "V3",
+      "doc_id": "D3",
+      "kind": "quote",
+      "term": "antimicrobial photodynamic therapy",
+      "quote": "Antimicrobial photodynamic therapy of oral biofilms",
+      "status": "verbatim",
+      "locator": {
+        "doc": "D3",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 16,
+        "char_end": 67
+      },
+      "spans": [
+        {
+          "char_start": 16,
+          "char_end": 67,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ]
+    },
+    {
+      "evidence_id": "R3:m2",
+      "result_id": "R3",
+      "view_id": "V3",
+      "doc_id": "D3",
+      "kind": "quote",
+      "term": "oral biofilms",
+      "quote": "oral biofilms",
+      "status": "verbatim",
+      "locator": {
+        "doc": "D3",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 54,
+        "char_end": 67
+      },
+      "spans": [
+        {
+          "char_start": 54,
+          "char_end": 67,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ]
+    },
+    {
+      "evidence_id": "R3:m3",
+      "result_id": "R3",
+      "view_id": "V3",
+      "doc_id": "D3",
+      "kind": "quote",
+      "term": "photodynamic therapy",
+      "quote": "photodynamic therapy",
+      "status": "verbatim",
+      "locator": {
+        "doc": "D3",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 30,
+        "char_end": 50
+      },
+      "spans": [
+        {
+          "char_start": 30,
+          "char_end": 50,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ]
+    },
+    {
+      "evidence_id": "R4:m1",
+      "result_id": "R4",
+      "view_id": "V4",
+      "doc_id": "D4",
+      "kind": "quote",
+      "term": "terapia fotodinâmica antimicrobiana",
+      "quote": "Terapia fotodinâmica antimicrobiana de biofilmes orais",
+      "status": "verbatim",
+      "locator": {
+        "doc": "D4",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 16,
+        "char_end": 70
+      },
+      "spans": [
+        {
+          "char_start": 16,
+          "char_end": 70,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ]
+    },
+    {
+      "evidence_id": "R4:m2",
+      "result_id": "R4",
+      "view_id": "V4",
+      "doc_id": "D4",
+      "kind": "quote",
+      "term": "azul de metileno",
+      "quote": "O azul de metileno foi usado como fotossensibilizador",
+      "status": "verbatim",
+      "locator": {
+        "doc": "D4",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 576,
+        "char_end": 629
+      },
+      "spans": [
+        {
+          "char_start": 576,
+          "char_end": 629,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ]
+    },
+    {
+      "evidence_id": "R5:m1",
+      "result_id": "R5",
+      "view_id": "V5",
+      "doc_id": "D5",
+      "kind": "quote",
+      "term": "photodynamic inactivation",
+      "quote": "Methylene blue-mediated photodynamic inactivation of multispecies oral biofilms",
+      "status": "verbatim",
+      "locator": {
+        "doc": "D5",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 16,
+        "char_end": 95
+      },
+      "spans": [
+        {
+          "char_start": 16,
+          "char_end": 95,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ]
+    },
+    {
+      "evidence_id": "R5:m2",
+      "result_id": "R5",
+      "view_id": "V5",
+      "doc_id": "D5",
+      "kind": "quote",
+      "term": "methylene blue",
+      "quote": "Methylene blue-mediated photodynamic inactivation",
+      "status": "verbatim",
+      "locator": {
+        "doc": "D5",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 16,
+        "char_end": 65
+      },
+      "spans": [
+        {
+          "char_start": 16,
+          "char_end": 65,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ]
+    },
+    {
+      "evidence_id": "R7:m1",
+      "result_id": "R7",
+      "view_id": "V4",
+      "doc_id": "D4",
+      "kind": "quote",
+      "term": "terapia fotodinâmica antimicrobiana",
+      "quote": "Terapia fotodinâmica antimicrobiana de biofilmes orais",
+      "status": "verbatim",
+      "locator": {
+        "doc": "D4",
+        "block_id": "b0001",
+        "page": 1,
+        "section": "",
+        "char_start": 16,
+        "char_end": 70
+      },
+      "spans": [
+        {
+          "char_start": 16,
+          "char_end": 70,
+          "block_id": "b0001",
+          "page": 1,
+          "section": "",
+          "match_type": "verbatim"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "verbatim": 12
+  }
+}
