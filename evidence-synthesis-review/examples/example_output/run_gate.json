@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "errors": [],
+  "status_notes": [],
+  "outputs": {
+    "review_report": "review_report.md",
+    "evidence_matrix": "evidence_matrix.csv",
+    "protocol": "protocol.json"
+  },
+  "files": [
+    "claims.json",
+    "evidence.json",
+    "evidence_matrix.csv",
+    "evidence_matrix.json",
+    "protocol.json",
+    "result.json",
+    "review.md",
+    "review_report.md",
+    "sources_manifest.json",
+    "uncertainty.json",
+    "verification_report.json"
+  ]
+}

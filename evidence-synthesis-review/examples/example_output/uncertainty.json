@@ -1,0 +1,47 @@
+{
+  "case_id": "SELF-DRS-01",
+  "uncertainty": [
+    {
+      "id": "U1",
+      "kind": "conflict",
+      "item": "总体效应与 40 人亚组结果不一致",
+      "handling": "作为冲突列出，不合并为单一估计"
+    },
+    {
+      "id": "U2",
+      "kind": "bias",
+      "item": "观察性队列存在饮食残余混杂",
+      "handling": "降级为低置信度推断依据"
+    },
+    {
+      "id": "U3",
+      "kind": "gap",
+      "item": "缺少长期随访",
+      "handling": "结论不外推到 24 周以后"
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "CF1",
+      "statement": "队列总体 9.2% 的效应在 40 人亚组中未复现（1.1%，p=0.61）。",
+      "resolution": "保留两者；亚组样本小且为探索性，主结论以总体估计为准并标注异质性。",
+      "support": [
+        {
+          "source_id": "S01",
+          "block_id": "S01.B002",
+          "quote": "the 24-week effect estimate was not replicated in the smaller subgroup of 40 participants"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G1",
+      "statement": "没有 24 周以上的长期随访数据。"
+    }
+  ],
+  "limitations": [
+    "Synthetic self-check case, not a real review."
+  ],
+  "rules": "材料事实 / 合理推断 / 无法确定 三类分开标注；冲突保留并说明处理；空白不补造。"
+}

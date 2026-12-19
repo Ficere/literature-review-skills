@@ -1,0 +1,7 @@
+# Smith 2023 randomized trial of intervention X
+
+Abstract. In a randomized trial of 120 adults, intervention X reduced biomarker Y by 18.5% compared with placebo over 12 weeks (p = 0.02). Adverse events were mild in both arms.
+
+Methods. Adults aged 18-65 years were randomized 1:1 to X (n=60) or placebo (n=60); the primary outcome was change in biomarker Y at week 12.
+
+Limitations. The trial was single-centre and follow-up ended at 12 weeks.

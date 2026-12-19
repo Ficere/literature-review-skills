@@ -1,0 +1,9 @@
+{
+  "project": "synthetic",
+  "measures": [
+    {
+      "name": "biomarker Y",
+      "unit": "mg/L"
+    }
+  ]
+}

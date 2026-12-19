@@ -1,0 +1,248 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "code": "MISSING_PROTOCOL",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "MISSING_EVIDENCE",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "MISSING_CLAIMS",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "P_QUESTION",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "P_SCOPE",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "P_INCLUSION",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "P_EXCLUSION",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "P_DECISION_RULE",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "P_SEARCH",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "P_FIELDS",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "E_RECORDS_TYPE",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RECORD_CITATION_0",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RECORD_FIELDS_0",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RECORD_DECISION_0",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RECORD_REASON_0",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RECORD_CITATION_1",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RECORD_FIELDS_1",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RECORD_DECISION_1",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RECORD_REASON_1",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RECORD_CITATION_2",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RECORD_FIELDS_2",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RECORD_DECISION_2",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RECORD_REASON_2",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "E_LOG_TYPE",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "E_COVERAGE",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "C_CLAIMS_TYPE",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_TYPE_0",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_STATEMENT_0",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_FACT_SUPPORT_0",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_NUMBERS_0",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_TYPE_1",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_STATEMENT_1",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_FACT_SUPPORT_1",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_NUMBERS_1",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_TYPE_2",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_STATEMENT_2",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_INF_PREMISES_2",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_INF_REASONING_2",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_NUMBERS_2",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_TYPE_3",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_STATEMENT_3",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_UNKNOWN_WHY_3",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "CLAIM_NUMBERS_3",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "C_CONFLICTS_TYPE",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "C_GAPS_TYPE",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "C_UNCERTAINTY",
+      "ok": true,
+      "message": ""
+    }
+  ],
+  "stats": {
+    "sources": 4,
+    "materials": 4,
+    "records": 3,
+    "claims": 4,
+    "conflicts": 1,
+    "gaps": 1,
+    "uncertainty": 3,
+    "included": 2,
+    "protocol_present": true
+  }
+}

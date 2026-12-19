@@ -1,0 +1,14 @@
+{
+  "claims": [
+    {"claim_id": "C1", "type": "fact", "confidence": "high", "statement": "",
+     "support": [{"source_id": "S01", "block_id": "S01.B001", "quote": ""}]},
+    {"claim_id": "C2", "type": "inference", "confidence": "low", "statement": "",
+     "premises": ["C1"], "reasoning": "", "support": []},
+    {"claim_id": "C3", "type": "unknown", "confidence": "low", "statement": "", "why_unknown": ""}
+  ],
+  "conflicts": [],
+  "gaps": [],
+  "uncertainty": [{"id": "U1", "kind": "gap", "item": "", "handling": ""}],
+  "limitations": [],
+  "conclusion": ""
+}

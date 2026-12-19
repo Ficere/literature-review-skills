@@ -1,0 +1,12 @@
+{
+  "research_question": "",
+  "scope": {"population": "", "timeframe": "", "languages": [], "source_types": []},
+  "screening": {
+    "inclusion_criteria": [{"id": "I1", "criterion": ""}],
+    "exclusion_criteria": [{"id": "E1", "criterion": ""}],
+    "decision_rule": "满足全部纳入标准且不触发排除标准 → include；关键信息缺失 → unclear"
+  },
+  "search_strategy": {"sources": ["/input 下全部材料"], "queries": [], "screening_stages": ["title/abstract", "full text", "data extraction"]},
+  "evidence_fields": ["study_type", "population", "intervention_or_exposure", "comparator", "outcome", "key_result", "limitations"],
+  "limitations": []
+}

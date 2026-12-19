@@ -1,0 +1,12 @@
+{
+  "case_id": "SELF-DRS-01",
+  "research_question": "Does intervention X reduce biomarker Y in adults?",
+  "output_contract": {
+    "review_report": "review_report.md",
+    "evidence_matrix": "evidence_matrix.csv",
+    "protocol": "protocol.json"
+  },
+  "questions": [
+    "What is the effect of X on Y?"
+  ]
+}

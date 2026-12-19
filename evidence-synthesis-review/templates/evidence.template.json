@@ -1,0 +1,12 @@
+{
+  "records": [
+    {
+      "record_id": "R01", "source_id": "S01", "citation": "",
+      "study_type": "", "population": "", "intervention_or_exposure": "", "comparator": "",
+      "outcome": "", "key_result": "", "limitations": "",
+      "screening": {"decision": "include", "criterion_ids": ["I1"], "reason": "",
+                    "block_id": "S01.B001", "quote": ""}
+    }
+  ],
+  "screening_log": []
+}

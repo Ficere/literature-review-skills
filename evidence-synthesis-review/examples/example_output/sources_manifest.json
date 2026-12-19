@@ -1,0 +1,45 @@
+{
+  "case_id": "SELF-DRS-01",
+  "sources": [
+    {
+      "source_id": "S01",
+      "path": "lee2024_cohort.pdf",
+      "role": "material",
+      "kind": "pdf",
+      "bytes": 1283,
+      "sha256": "97465d95d5a26d1c6b6d7a052a1deeb0c8bd4e3ff6f696325f1c10da099350b3",
+      "title": "Lee 2024 prospective cohort of intervention X",
+      "n_blocks": 3
+    },
+    {
+      "source_id": "S02",
+      "path": "notes.json",
+      "role": "material",
+      "kind": "json",
+      "bytes": 112,
+      "sha256": "4c43cd45cbe8e45a2316cad4f93886ca0763342fd4ed8ed11acfc02fb255281d",
+      "title": "synthetic",
+      "n_blocks": 2
+    },
+    {
+      "source_id": "S03",
+      "path": "records.csv",
+      "role": "material",
+      "kind": "csv",
+      "bytes": 231,
+      "sha256": "ccda6e5193d1b947b19fe6541c64c204a76ae393c89322b4721b3bc61bc4b4b7",
+      "title": "record_id | source | citation | study_type | key_result",
+      "n_blocks": 3
+    },
+    {
+      "source_id": "S04",
+      "path": "smith2023_trial.txt",
+      "role": "material",
+      "kind": "txt",
+      "bytes": 445,
+      "sha256": "8e7ff26fba043ba6f8090775d7f055369d0aeea0ab24d79be2c13a726fcc6025",
+      "title": "Smith 2023 randomized trial of intervention X",
+      "n_blocks": 1
+    }
+  ]
+}

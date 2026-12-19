@@ -1,0 +1,61 @@
+{
+  "research_question": "Does intervention X reduce biomarker Y in adults?",
+  "scope": {
+    "population": "adults",
+    "outcome": "biomarker Y",
+    "timeframe": "any",
+    "languages": [
+      "English"
+    ]
+  },
+  "screening": {
+    "inclusion_criteria": [
+      {
+        "id": "I1",
+        "criterion": "Reports intervention X and a quantitative outcome on biomarker Y"
+      },
+      {
+        "id": "I2",
+        "criterion": "Human participants"
+      }
+    ],
+    "exclusion_criteria": [
+      {
+        "id": "E1",
+        "criterion": "No quantitative biomarker Y result"
+      },
+      {
+        "id": "E2",
+        "criterion": "Not about intervention X"
+      }
+    ],
+    "decision_rule": "Include if I1 and I2 both hold and no exclusion criterion applies; otherwise exclude with reason."
+  },
+  "search_strategy": {
+    "sources": [
+      "all files provided in /input"
+    ],
+    "queries": [
+      "intervention X",
+      "biomarker Y",
+      "Y reduction"
+    ],
+    "screening_stages": [
+      "title/abstract",
+      "full text",
+      "data extraction"
+    ]
+  },
+  "evidence_fields": [
+    "study_type",
+    "population",
+    "intervention_or_exposure",
+    "comparator",
+    "outcome",
+    "key_result",
+    "limitations"
+  ],
+  "limitations": [
+    "Synthetic self-check case; three sources only; no external search."
+  ]
+}
