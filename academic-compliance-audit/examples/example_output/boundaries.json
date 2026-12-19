@@ -1,0 +1,179 @@
+{
+  "generated_at": "2026-12-19T00:02:17Z",
+  "case_id": "SELF-AUDIT-01",
+  "scope": "Synthetic manuscript (D1) checked against the synthetic journal guideline v3.2 and the six compliance facets plus facts/statistics; no external DOI/reference verification or image-data checks possible offline.",
+  "basis_sources": [
+    {
+      "id": "Abstract vs Methods",
+      "kind": "manuscript_internal",
+      "explanation": "Abstract reports 64 randomised participants; Methods reports 60 randomised participants; the two totals cannot both be correct without an explanation.",
+      "source": "",
+      "used_by": [
+        "F01"
+      ]
+    },
+    {
+      "id": "JG-ETH-1",
+      "kind": "input_guideline",
+      "explanation": "Target journal v3.2 requires an ethics approval statement for human-subjects research; the manuscript reports recruiting adults but full-text search finds no ethics/IRB statement.",
+      "source": "case.json#journal_guidelines.requirements[0]",
+      "used_by": [
+        "F02"
+      ]
+    },
+    {
+      "id": "JG-ETH-2",
+      "kind": "input_guideline",
+      "explanation": "Target journal v3.2 requires an informed-consent statement for human research; no consent wording was found.",
+      "source": "case.json#journal_guidelines.requirements[1]",
+      "used_by": [
+        "F03"
+      ]
+    },
+    {
+      "id": "JG-COI-1",
+      "kind": "input_guideline",
+      "explanation": "Target journal v3.2 requires a conflict-of-interest statement; none is present in the full text.",
+      "source": "case.json#journal_guidelines.requirements[3]",
+      "used_by": [
+        "F04"
+      ]
+    },
+    {
+      "id": "JG-REG-1",
+      "kind": "input_guideline",
+      "explanation": "The manuscript describes a randomised trial but reports no registry/registration number.",
+      "source": "case.json#journal_guidelines.requirements[2]",
+      "used_by": [
+        "F05"
+      ]
+    },
+    {
+      "id": "NORM-CITE-01",
+      "kind": "general_norm",
+      "explanation": "In-text citation [5] has no matching numbered entry in the reference list (only [1]-[4] are present).",
+      "source": "reference/norm_catalogue.json",
+      "used_by": [
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "title": "In-text citations and the reference list should correspond",
+      "text": "Every in-text citation should have a matching full reference entry, and entries should not be uncited unless explicitly marked as further reading.",
+      "scope": "all manuscripts",
+      "false_positive_note": "Numbering style can vary (brackets, superscripts); parse consistently before concluding a citation is missing. Do not infer fabrication from a formatting mismatch alone."
+    },
+    {
+      "id": "NORM-STAT-01",
+      "kind": "general_norm",
+      "explanation": "Results report p = 0.03 only; no confidence interval or standard error for the between-group difference is reported.",
+      "source": "reference/norm_catalogue.json",
+      "used_by": [
+        "F09"
+      ],
+      "title": "Statistical reporting should include uncertainty and effect size",
+      "text": "Primary comparisons should report effect sizes with confident intervals or standard errors, sample sizes per group, and the statistical method; p values alone are insufficient.",
+      "scope": "quantitative studies with inferential statistics",
+      "false_positive_note": "Descriptive/qualitative studies may not need CIs; check design first."
+    },
+    {
+      "id": "JG-DATA-1",
+      "kind": "input_guideline",
+      "explanation": "Target journal v3.2 requires a data availability statement; none is present.",
+      "source": "case.json#journal_guidelines.requirements[4]",
+      "used_by": [
+        "F10"
+      ]
+    },
+    {
+      "id": "NORM-FUND-01",
+      "kind": "general_norm",
+      "explanation": "No funding statement or 'no specific funding' declaration was found.",
+      "source": "reference/norm_catalogue.json",
+      "used_by": [
+        "F11"
+      ],
+      "title": "Funding sources should be disclosed",
+      "text": "Manuscripts should report funding sources (including 'no specific funding') and, where relevant, the role of the funder.",
+      "scope": "all manuscripts",
+      "false_positive_note": "Journal-specific formatting differences are not a violation of this general norm."
+    },
+    {
+      "id": "NORM-FACT-01",
+      "kind": "general_norm",
+      "explanation": "'prove' and 'first time' overstate what a single small single-centre trial can establish.",
+      "source": "reference/norm_catalogue.json",
+      "used_by": [
+        "F12"
+      ],
+      "title": "Internal factual/arithmetic claims should be consistent across the manuscript",
+      "text": "Numbers, units, group sizes, dates and claims should agree between abstract, methods, results and tables; contradictions are factual errors if both statements are verifiable in the text.",
+      "scope": "all manuscripts",
+      "false_positive_note": "Different time points/denominators can legitimately differ; quote both statements and explain the incompatibility."
+    },
+    {
+      "id": "NORM-COPY-01",
+      "kind": "general_norm",
+      "explanation": "The Figure 1 caption carries no source/permission/licence statement; whether the figure is original or third-party cannot be decided from the input.",
+      "source": "reference/norm_catalogue.json",
+      "used_by": [
+        "F13"
+      ],
+      "title": "Third-party figures, tables, code and data need source and licence/attribution",
+      "text": "Modified or reused figures, tables, images, code or datasets should state the original source and permission/licence; copyrighted assets should not be reused without permission.",
+      "scope": "all manuscripts containing third-party assets",
+      "false_positive_note": "An unlabelled figure may simply be original to the authors; absent evidence of reuse, mark 'needs confirmation', not a violation. Do not infer reuse from topic similarity."
+    },
+    {
+      "id": "NORM-CITE-03",
+      "kind": "general_norm",
+      "explanation": "DOI metadata cannot be resolved in this offline run; the identifier should be checked before production.",
+      "source": "reference/norm_catalogue.json",
+      "used_by": [
+        "F14"
+      ],
+      "title": "Reference metadata must be verifiable; unverified metadata must be flagged for review",
+      "text": "Claimed identifiers (DOI, PMID, registry numbers) and bibliographic metadata should be checkable against the cited source; when external verification is not possible in the available materials, mark the item as pending review rather than asserting an error.",
+      "scope": "all manuscripts",
+      "false_positive_note": "Offline runs cannot verify external DOIs; do not claim a reference is fabricated without an authoritative check."
+    }
+  ],
+  "pending_review": [
+    {
+      "id": "P1",
+      "facet": "copyright",
+      "reason": "Figure 1 来源/许可未知（可能为作者原创）",
+      "needed": "作者确认是否原创；若为第三方素材，提供来源与许可（如 CC BY）",
+      "finding_id": "F13",
+      "rule_candidate_id": "RC-014"
+    },
+    {
+      "id": "P2",
+      "facet": "citation",
+      "reason": "离线无法解析 DOI，不能确认 [1] 元数据一致",
+      "needed": "联网解析 doi:10.5555/synthetic.ref.0001 并核对作者/题名/期刊/年卷页",
+      "finding_id": "F14",
+      "rule_candidate_id": ""
+    }
+  ],
+  "not_checked": [
+    {
+      "facet": "copyright",
+      "item": "Figure 1 是否第三方素材及其许可范围",
+      "reason": "输入未说明图片来源；需作者确认或提供许可信息",
+      "rule_candidate_id": "RC-014"
+    }
+  ],
+  "limits": [
+    "仅依据 case 内 manuscript.md 与合成投稿指南 v3.2 审查；未联网核验 DOI/文献元数据，未做图像重复/原始数据分析。",
+    "合成自检示例，非正式案例结果。"
+  ],
+  "verification_policy": {
+    "factual_error": "requires verification=verified and manuscript_internal (>=2 quotes) or input_guideline basis",
+    "norm_violation": "requires verified basis: general_norm catalogue id, input_guideline with source, or manuscript_internal",
+    "evidence_insufficient": "requires verified absence evidence",
+    "pending_review": "used when external verification is needed; not an assertion of error/misconduct",
+    "misconduct_allegations": "only as pending_review, never asserted from style or missing statements"
+  },
+  "disclaimer": "Not legal advice and not a formal ethics-committee opinion; external fact/plagiarism/duplicate-publication checks require authoritative verification."
+}

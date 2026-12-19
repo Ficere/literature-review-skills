@@ -1,0 +1,177 @@
+{
+  "version": "academic-norm-catalogue-v1",
+  "note": "General, widely recognised academic norms used as a fallback basis when the input does not supply a target journal/venue guideline. They are NOT legal advice or a specific ethics-committee opinion; if the input provides a guideline, that guideline (basis.kind=input_guideline) takes precedence. Only ids in this catalogue may be used with basis.kind=general_norm.",
+  "norms": [
+    {
+      "id": "NORM-ETH-01",
+      "facet": "ethics",
+      "title": "Human-subjects research needs ethics review or an explicit exemption statement",
+      "text": "Studies involving human participants or identifiable human data should state the approving ethics committee/IRB (with approval number or waiver/exemption) in the manuscript, or state that the study was exempt.",
+      "scope": "human-subjects research, including secondary use of identifiable data",
+      "typical_severity": "major",
+      "false_positive_note": "Do not report a violation if the statement appears in a separate title page/cover letter that is part of the input; quote that location instead."
+    },
+    {
+      "id": "NORM-ETH-02",
+      "facet": "ethics",
+      "title": "Informed consent should be stated for human research",
+      "text": "Manuscripts reporting research on human participants should state that informed consent was obtained (or that the requirement was waived), or explain the consent procedure.",
+      "scope": "human-subjects research with participant-level data or samples",
+      "typical_severity": "major",
+      "false_positive_note": "A statement 'written informed consent was obtained from all participants' counts; do not flag a statement merely because it is short."
+    },
+    {
+      "id": "NORM-ETH-03",
+      "facet": "ethics",
+      "title": "Animal research needs ethical approval and animal-welfare compliance",
+      "text": "Studies using animals should state the approving body/permit and confirm compliance with animal-welfare regulations or the 3Rs.",
+      "scope": "animal experiments",
+      "typical_severity": "major",
+      "false_positive_note": "Not applicable to human-only or purely computational studies."
+    },
+    {
+      "id": "NORM-REG-01",
+      "facet": "ethics",
+      "title": "Clinical trials should report registration",
+      "text": "Prospective clinical trials should report the trial registry and registration number (or explain why the study was not registered).",
+      "scope": "prospective clinical trials / interventional studies",
+      "typical_severity": "major",
+      "false_positive_note": "Only applicable when the design is an interventional trial; retrospective observational studies do not require trial registration."
+    },
+    {
+      "id": "NORM-COI-01",
+      "facet": "academic_integrity",
+      "title": "Conflicts of interest should be declared",
+      "text": "Manuscripts should include a conflict-of-interest/competing-interests statement (including 'none declared') for all authors.",
+      "scope": "all manuscripts",
+      "typical_severity": "major",
+      "false_positive_note": "A sentence such as 'The authors declare no competing interests' satisfies the norm regardless of where it appears (e.g., under Funding)."
+    },
+    {
+      "id": "NORM-FUND-01",
+      "facet": "academic_integrity",
+      "title": "Funding sources should be disclosed",
+      "text": "Manuscripts should report funding sources (including 'no specific funding') and, where relevant, the role of the funder.",
+      "scope": "all manuscripts",
+      "typical_severity": "minor",
+      "false_positive_note": "Journal-specific formatting differences are not a violation of this general norm."
+    },
+    {
+      "id": "NORM-DATA-01",
+      "facet": "privacy_data",
+      "title": "Data availability should be stated",
+      "text": "Manuscripts should state whether and how the underlying data are available, or explain the restriction (privacy, licence, third-party ownership).",
+      "scope": "all manuscripts; required by many journals",
+      "typical_severity": "minor",
+      "false_positive_note": "If access is restricted for privacy/legal reasons, the correct finding is a missing/insufficient statement or a needed clarification, not an accusation of withholding data."
+    },
+    {
+      "id": "NORM-AUTH-01",
+      "facet": "academic_integrity",
+      "title": "Author contributions should be described",
+      "text": "Authorship contributions (e.g., CRediT roles) should be specified when required by the target venue; all listed authors should meet authorship criteria and acknowledgements should not imply authorship.",
+      "scope": "multi-author manuscripts",
+      "typical_severity": "minor",
+      "false_positive_note": "Many venues do not require a contribution statement; treat as a suggestion/submission check rather than misconduct."
+    },
+    {
+      "id": "NORM-CITE-01",
+      "facet": "citation",
+      "title": "In-text citations and the reference list should correspond",
+      "text": "Every in-text citation should have a matching full reference entry, and entries should not be uncited unless explicitly marked as further reading.",
+      "scope": "all manuscripts",
+      "typical_severity": "minor",
+      "false_positive_note": "Numbering style can vary (brackets, superscripts); parse consistently before concluding a citation is missing. Do not infer fabrication from a formatting mismatch alone."
+    },
+    {
+      "id": "NORM-CITE-02",
+      "facet": "citation",
+      "title": "Reference formatting should follow the target venue style",
+      "text": "Reference style should be consistent with the target journal/venue author guidelines (e.g., numbered Vancouver vs author-year); style preferences alone are not misconduct.",
+      "scope": "all manuscripts; exact rules come from the target venue guideline when provided",
+      "typical_severity": "minor",
+      "false_positive_note": "If the target guideline is absent, inconsistency between two formats is at most a style suggestion, not a violation. Do not call style differences 'academic misconduct'."
+    },
+    {
+      "id": "NORM-CITE-03",
+      "facet": "citation",
+      "title": "Reference metadata must be verifiable; unverified metadata must be flagged for review",
+      "text": "Claimed identifiers (DOI, PMID, registry numbers) and bibliographic metadata should be checkable against the cited source; when external verification is not possible in the available materials, mark the item as pending review rather than asserting an error.",
+      "scope": "all manuscripts",
+      "typical_severity": "info",
+      "false_positive_note": "Offline runs cannot verify external DOIs; do not claim a reference is fabricated without an authoritative check."
+    },
+    {
+      "id": "NORM-PRIV-01",
+      "facet": "privacy_data",
+      "title": "Personal/identifiable data and restricted data need a lawful basis and minimisation",
+      "text": "Manuscripts using identifiable participant information, unpublished third-party data or restricted datasets should state consent/permission/approval and remove unnecessary identifiers (or justify their retention).",
+      "scope": "human-subjects data, restricted or third-party datasets",
+      "typical_severity": "major",
+      "false_positive_note": "Corresponding-author email/affiliation in the front matter is normal publication practice and is not by itself a privacy violation; do not flag author contact details as patient-identifying data."
+    },
+    {
+      "id": "NORM-COPY-01",
+      "facet": "copyright",
+      "title": "Third-party figures, tables, code and data need source and licence/attribution",
+      "text": "Modified or reused figures, tables, images, code or datasets should state the original source and permission/licence; copyrighted assets should not be reused without permission.",
+      "scope": "all manuscripts containing third-party assets",
+      "typical_severity": "major",
+      "false_positive_note": "An unlabelled figure may simply be original to the authors; absent evidence of reuse, mark 'needs confirmation', not a violation. Do not infer reuse from topic similarity."
+    },
+    {
+      "id": "NORM-STAT-01",
+      "facet": "statistics",
+      "title": "Statistical reporting should include uncertainty and effect size",
+      "text": "Primary comparisons should report effect sizes with confident intervals or standard errors, sample sizes per group, and the statistical method; p values alone are insufficient.",
+      "scope": "quantitative studies with inferential statistics",
+      "typical_severity": "minor",
+      "false_positive_note": "Descriptive/qualitative studies may not need CIs; check design first."
+    },
+    {
+      "id": "NORM-STAT-02",
+      "facet": "statistics",
+      "title": "Selective/multiple comparisons and missing data should be handled and reported",
+      "text": "Manuscripts should specify the primary outcome, adjustment for multiple comparisons (or prespecification), and how missing data/attrition were handled.",
+      "scope": "quantitative studies with multiple comparisons or missing data",
+      "typical_severity": "major",
+      "false_positive_note": "Exploratory analyses can be labelled as such; do not require multiplicity adjustment for clearly exploratory/hypothesis-generating analyses."
+    },
+    {
+      "id": "NORM-STR-01",
+      "facet": "methods",
+      "title": "Study reporting should follow the design-appropriate reporting guideline",
+      "text": "Trials, observational studies, systematic reviews and diagnostic studies should report the items of the corresponding guideline (CONSORT, STROBE, PRISMA, STARD, ARRIVE, CARE, etc.), or explain deviations.",
+      "scope": "studies with an applicable reporting guideline",
+      "typical_severity": "minor",
+      "false_positive_note": "Do not require items that do not apply to the design; a missing checklist file is not a manuscript error."
+    },
+    {
+      "id": "NORM-ITAL-01",
+      "facet": "submission",
+      "title": "Venue-specific submission rules must come from the provided guideline version",
+      "text": "Word limits, abstract format, figure/table limits, reference style, required statements and similar submission rules are defined by the target venue's author guideline; cite the guideline/version supplied in the input.",
+      "scope": "submission checks",
+      "typical_severity": "minor",
+      "false_positive_note": "Never invent a word limit, fee, deadline or journal rule; if no guideline was provided, mark the check unverifiable/not_checked."
+    },
+    {
+      "id": "NORM-DUP-01",
+      "facet": "academic_integrity",
+      "title": "Reuse of text/data/figures (including duplicate publication) should be disclosed",
+      "text": "Repeated text, prior publication or overlapping datasets should be disclosed and citeable; identical text in two different documents in the input should be flagged for review, not automatically labelled misconduct.",
+      "scope": "all manuscripts; multi-document inputs",
+      "typical_severity": "major",
+      "false_positive_note": "Common methods/template sentences and quotations are normal; require substantial overlap or an explicit disclosure issue before raising a finding."
+    },
+    {
+      "id": "NORM-FACT-01",
+      "facet": "facts",
+      "title": "Internal factual/arithmetic claims should be consistent across the manuscript",
+      "text": "Numbers, units, group sizes, dates and claims should agree between abstract, methods, results and tables; contradictions are factual errors if both statements are verifiable in the text.",
+      "scope": "all manuscripts",
+      "typical_severity": "major",
+      "false_positive_note": "Different time points/denominators can legitimately differ; quote both statements and explain the incompatibility."
+    }
+  ]
+}

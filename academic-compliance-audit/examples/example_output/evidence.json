@@ -1,0 +1,616 @@
+{
+  "generated_at": "2026-12-19T00:02:17Z",
+  "source": "findings.json",
+  "items": [
+    {
+      "evidence_id": "F01:loc",
+      "source": "findings.json",
+      "note": "Abstract",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "We randomly assigned 64 adults with type 2 diabetes to a daily 30-minute walking programme (n=32) or usual care (n=32) for 12 weeks.",
+      "spans": [
+        {
+          "char_start": 192,
+          "char_end": 324,
+          "block_id": "b0003",
+          "page": 1,
+          "section": "Abstract",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0003",
+        "page": 1,
+        "section": "Abstract",
+        "char_start": 192,
+        "char_end": 324
+      },
+      "finding_id": "F01",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F01:s1",
+      "source": "findings.json",
+      "note": "",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "60 participants were randomised (30 per group) to daily walking or usual care for 12 weeks.",
+      "spans": [
+        {
+          "char_start": 753,
+          "char_end": 844,
+          "block_id": "b0007",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0007",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 753,
+        "char_end": 844
+      },
+      "finding_id": "F01",
+      "local_id": "s1"
+    },
+    {
+      "evidence_id": "F02:loc",
+      "source": "findings.json",
+      "note": "Methods",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "Adults with type 2 diabetes were recruited from a single outpatient clinic by convenience sampling.",
+      "spans": [
+        {
+          "char_start": 653,
+          "char_end": 752,
+          "block_id": "b0007",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0007",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 653,
+        "char_end": 752
+      },
+      "finding_id": "F02",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F02:s1",
+      "source": "findings.json",
+      "note": "",
+      "kind": "absence",
+      "status": "verified_absence",
+      "doc_id": "D1",
+      "quote": "",
+      "search_terms": [
+        "ethic",
+        "irb",
+        "institutional review board",
+        "ethics committee",
+        "ethics approval",
+        "ethical approval",
+        "伦理",
+        "伦理委员会",
+        "伦理审查"
+      ],
+      "matched_terms": [],
+      "locator": {
+        "note": "searched full indexed text of D1",
+        "blocks_searched": 13
+      },
+      "finding_id": "F02",
+      "local_id": "s1"
+    },
+    {
+      "evidence_id": "F03:loc",
+      "source": "findings.json",
+      "note": "Methods",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "Adults with type 2 diabetes were recruited from a single outpatient clinic by convenience sampling.",
+      "spans": [
+        {
+          "char_start": 653,
+          "char_end": 752,
+          "block_id": "b0007",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0007",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 653,
+        "char_end": 752
+      },
+      "finding_id": "F03",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F03:s1",
+      "source": "findings.json",
+      "note": "",
+      "kind": "absence",
+      "status": "verified_absence",
+      "doc_id": "D1",
+      "quote": "",
+      "search_terms": [
+        "informed consent",
+        "written consent",
+        "consent was obtained",
+        "知情同意",
+        "consent"
+      ],
+      "matched_terms": [],
+      "locator": {
+        "note": "searched full indexed text of D1",
+        "blocks_searched": 13
+      },
+      "finding_id": "F03",
+      "local_id": "s1"
+    },
+    {
+      "evidence_id": "F04:loc",
+      "source": "findings.json",
+      "note": "Methods",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "Adults with type 2 diabetes were recruited from a single outpatient clinic by convenience sampling.",
+      "spans": [
+        {
+          "char_start": 653,
+          "char_end": 752,
+          "block_id": "b0007",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0007",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 653,
+        "char_end": 752
+      },
+      "finding_id": "F04",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F04:s1",
+      "source": "findings.json",
+      "note": "",
+      "kind": "absence",
+      "status": "verified_absence",
+      "doc_id": "D1",
+      "quote": "",
+      "search_terms": [
+        "conflict of interest",
+        "competing interests",
+        "conflicts of interest",
+        "competing interest",
+        "declare no conflict",
+        "利益冲突",
+        "利益声明"
+      ],
+      "matched_terms": [],
+      "locator": {
+        "note": "searched full indexed text of D1",
+        "blocks_searched": 13
+      },
+      "finding_id": "F04",
+      "local_id": "s1"
+    },
+    {
+      "evidence_id": "F05:loc",
+      "source": "findings.json",
+      "note": "Methods",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "Adults with type 2 diabetes were recruited from a single outpatient clinic by convenience sampling.",
+      "spans": [
+        {
+          "char_start": 653,
+          "char_end": 752,
+          "block_id": "b0007",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0007",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 653,
+        "char_end": 752
+      },
+      "finding_id": "F05",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F05:s1",
+      "source": "findings.json",
+      "note": "",
+      "kind": "absence",
+      "status": "verified_absence",
+      "doc_id": "D1",
+      "quote": "",
+      "search_terms": [
+        "clinicaltrials.gov",
+        "isrctn",
+        "chictr",
+        "trial registration",
+        "registration number",
+        "registered at",
+        "注册号",
+        "临床试验注册"
+      ],
+      "matched_terms": [],
+      "locator": {
+        "note": "searched full indexed text of D1",
+        "blocks_searched": 13
+      },
+      "finding_id": "F05",
+      "local_id": "s1"
+    },
+    {
+      "evidence_id": "F06:loc",
+      "source": "findings.json",
+      "note": "Introduction",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "Previous trials have reported modest effects [2,5].",
+      "spans": [
+        {
+          "char_start": 541,
+          "char_end": 592,
+          "block_id": "b0005",
+          "page": 1,
+          "section": "Introduction",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0005",
+        "page": 1,
+        "section": "Introduction",
+        "char_start": 541,
+        "char_end": 592
+      },
+      "finding_id": "F06",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F07:loc",
+      "source": "findings.json",
+      "note": "References",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "[3] Example D.",
+      "spans": [
+        {
+          "char_start": 1794,
+          "char_end": 1808,
+          "block_id": "b0013",
+          "page": 1,
+          "section": "References",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0013",
+        "page": 1,
+        "section": "References",
+        "char_start": 1794,
+        "char_end": 1808
+      },
+      "finding_id": "F07",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F08:loc",
+      "source": "findings.json",
+      "note": "References",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "[4] Example E.",
+      "spans": [
+        {
+          "char_start": 1863,
+          "char_end": 1877,
+          "block_id": "b0013",
+          "page": 1,
+          "section": "References",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0013",
+        "page": 1,
+        "section": "References",
+        "char_start": 1863,
+        "char_end": 1877
+      },
+      "finding_id": "F08",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F09:loc",
+      "source": "findings.json",
+      "note": "Results",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "The between-group difference in HbA1c was -0.5% (p = 0.03).",
+      "spans": [
+        {
+          "char_start": 1155,
+          "char_end": 1214,
+          "block_id": "b0009",
+          "page": 1,
+          "section": "Results",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0009",
+        "page": 1,
+        "section": "Results",
+        "char_start": 1155,
+        "char_end": 1214
+      },
+      "finding_id": "F09",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F09:s1",
+      "source": "findings.json",
+      "note": "",
+      "kind": "absence",
+      "status": "verified_absence",
+      "doc_id": "D1",
+      "quote": "",
+      "search_terms": [
+        "95% confidence interval",
+        "95% CI",
+        "confidence interval"
+      ],
+      "matched_terms": [],
+      "locator": {
+        "note": "searched full indexed text of D1",
+        "blocks_searched": 13
+      },
+      "finding_id": "F09",
+      "local_id": "s1"
+    },
+    {
+      "evidence_id": "F10:loc",
+      "source": "findings.json",
+      "note": "Methods",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "Adults with type 2 diabetes were recruited from a single outpatient clinic by convenience sampling.",
+      "spans": [
+        {
+          "char_start": 653,
+          "char_end": 752,
+          "block_id": "b0007",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0007",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 653,
+        "char_end": 752
+      },
+      "finding_id": "F10",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F10:s1",
+      "source": "findings.json",
+      "note": "",
+      "kind": "absence",
+      "status": "verified_absence",
+      "doc_id": "D1",
+      "quote": "",
+      "search_terms": [
+        "data availability",
+        "data are available",
+        "data availability statement",
+        "data can be obtained",
+        "data are deposited",
+        "数据可用性",
+        "数据获取"
+      ],
+      "matched_terms": [],
+      "locator": {
+        "note": "searched full indexed text of D1",
+        "blocks_searched": 13
+      },
+      "finding_id": "F10",
+      "local_id": "s1"
+    },
+    {
+      "evidence_id": "F11:loc",
+      "source": "findings.json",
+      "note": "Methods",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "Adults with type 2 diabetes were recruited from a single outpatient clinic by convenience sampling.",
+      "spans": [
+        {
+          "char_start": 653,
+          "char_end": 752,
+          "block_id": "b0007",
+          "page": 1,
+          "section": "Methods",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0007",
+        "page": 1,
+        "section": "Methods",
+        "char_start": 653,
+        "char_end": 752
+      },
+      "finding_id": "F11",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F11:s1",
+      "source": "findings.json",
+      "note": "",
+      "kind": "absence",
+      "status": "verified_absence",
+      "doc_id": "D1",
+      "quote": "",
+      "search_terms": [
+        "funding",
+        "funded by",
+        "this work was supported",
+        "grant",
+        "资助",
+        "基金项目"
+      ],
+      "matched_terms": [],
+      "locator": {
+        "note": "searched full indexed text of D1",
+        "blocks_searched": 13
+      },
+      "finding_id": "F11",
+      "local_id": "s1"
+    },
+    {
+      "evidence_id": "F12:loc",
+      "source": "findings.json",
+      "note": "Discussion",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "These findings prove that walking is the first time an effective lifestyle intervention for type 2 diabetes.",
+      "spans": [
+        {
+          "char_start": 1404,
+          "char_end": 1512,
+          "block_id": "b0011",
+          "page": 1,
+          "section": "Discussion",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0011",
+        "page": 1,
+        "section": "Discussion",
+        "char_start": 1404,
+        "char_end": 1512
+      },
+      "finding_id": "F12",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F13:loc",
+      "source": "findings.json",
+      "note": "Results",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "Figure 1. HbA1c at baseline and 12 weeks in the walking and usual care groups.",
+      "spans": [
+        {
+          "char_start": 1248,
+          "char_end": 1326,
+          "block_id": "b0009",
+          "page": 1,
+          "section": "Results",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0009",
+        "page": 1,
+        "section": "Results",
+        "char_start": 1248,
+        "char_end": 1326
+      },
+      "finding_id": "F13",
+      "local_id": "loc"
+    },
+    {
+      "evidence_id": "F14:loc",
+      "source": "findings.json",
+      "note": "References",
+      "kind": "quote",
+      "status": "verbatim",
+      "doc_id": "D1",
+      "quote": "doi:10.5555/synthetic.ref.0001",
+      "spans": [
+        {
+          "char_start": 1679,
+          "char_end": 1709,
+          "block_id": "b0013",
+          "page": 1,
+          "section": "References",
+          "match_type": "verbatim"
+        }
+      ],
+      "locator": {
+        "doc": "D1",
+        "block_id": "b0013",
+        "page": 1,
+        "section": "References",
+        "char_start": 1679,
+        "char_end": 1709
+      },
+      "finding_id": "F14",
+      "local_id": "loc"
+    }
+  ],
+  "counts": {
+    "verbatim": 15,
+    "verified_absence": 7
+  }
+}

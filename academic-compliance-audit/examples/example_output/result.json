@@ -1,0 +1,94 @@
+{
+  "case_id": "SELF-AUDIT-01",
+  "status": "partial",
+  "skill": "academic-compliance-audit",
+  "skill_version": "1.0.0",
+  "output_files": {
+    "findings": "findings.json",
+    "checklist": "checklist.json",
+    "evidence": "evidence.json",
+    "boundaries": "boundaries.json",
+    "report": "audit_report.md"
+  },
+  "summary": {
+    "n_findings": 14,
+    "by_severity": {
+      "major": 5,
+      "minor": 4,
+      "info": 5
+    },
+    "by_type": {
+      "factual_error": 1,
+      "norm_violation": 6,
+      "suggestion": 4,
+      "evidence_insufficient": 1,
+      "pending_review": 2
+    },
+    "by_facet": {
+      "facts": 2,
+      "ethics": 3,
+      "academic_integrity": 2,
+      "citation": 4,
+      "statistics": 1,
+      "privacy_data": 1,
+      "copyright": 1
+    },
+    "n_pending": 2,
+    "n_not_checked": 1,
+    "n_rule_candidates": 16,
+    "facets": {
+      "academic_integrity": "checked_with_findings",
+      "citation": "checked_with_findings",
+      "privacy_data": "checked_with_findings",
+      "copyright": "partially_checked",
+      "ethics": "checked_with_findings",
+      "submission": "checked_with_findings",
+      "facts": "checked_with_findings",
+      "statistics": "checked_with_findings"
+    },
+    "verdict": "issues_found"
+  },
+  "sources": [
+    {
+      "id": "D1",
+      "path": "manuscript.md",
+      "role": "material",
+      "chars": 1931,
+      "sha256": "04373752a1f04fb0b16a83d25aa4e73b022ff3d3d544fbc1a3319c67ca606a65"
+    }
+  ],
+  "uncertainty": [
+    "仅依据 case 内 manuscript.md 与合成投稿指南 v3.2 审查；未联网核验 DOI/文献元数据，未做图像重复/原始数据分析。",
+    "合成自检示例，非正式案例结果。",
+    "pending review: P1 (copyright)",
+    "pending review: P2 (citation)"
+  ],
+  "change_records": [
+    {
+      "at": "2026-12-19T00:02:17Z",
+      "change": "initial assembly",
+      "reason": "assembled from work/findings.validated.json + evidence.json"
+    }
+  ],
+  "run": {
+    "generated_at": "2026-12-19T00:02:17Z",
+    "python": "3.14.6",
+    "input_dir": "work/_selfcheck/case",
+    "work_dir": "work/_selfcheck/work",
+    "output_dir": "work/_selfcheck/output",
+    "scripts": [
+      "probe_env.py",
+      "discover_input.py",
+      "extract_docs.py",
+      "rule_checks.py",
+      "validate_findings.py",
+      "assemble_outputs.py",
+      "validate_outputs.py"
+    ]
+  },
+  "findings": "findings.json",
+  "checklist": "checklist.json",
+  "evidence": "evidence.json",
+  "boundaries": "boundaries.json",
+  "report": "audit_report.md"
+}

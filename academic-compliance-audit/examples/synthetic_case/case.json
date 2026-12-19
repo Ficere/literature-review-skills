@@ -1,0 +1,30 @@
+{
+  "case_id": "SELF-AUDIT-01",
+  "note": "Synthetic, self-authored example case (fictional manuscript, fictional 10.5555 DOIs, fictional journal guideline). NOT a formal hidden case and NOT a prepared answer.",
+  "task": "Review the manuscript against the target journal's author guidelines and the six compliance facets; report typed findings with location, basis, severity and concrete revision; mark unverifiable items as pending review.",
+  "review_facets": ["academic_integrity", "citation", "privacy_data", "copyright", "ethics", "submission"],
+  "journal_guidelines": {
+    "target_venue": "Synthetic Journal of Diabetes Research",
+    "guideline_version": "Author Guidelines v3.2 (2024-01)",
+    "requirements": [
+      {"id": "JG-ETH-1", "requirement": "Human-subjects research must include an ethics approval statement (committee and approval number or waiver)."},
+      {"id": "JG-ETH-2", "requirement": "A statement of informed consent is required for human research."},
+      {"id": "JG-REG-1", "requirement": "Clinical trials must report trial registration (registry and number)."},
+      {"id": "JG-COI-1", "requirement": "All submissions must include a conflict-of-interest statement."},
+      {"id": "JG-DATA-1", "requirement": "A data availability statement is required."},
+      {"id": "JG-REF-1", "requirement": "References: numbered Vancouver style, in square brackets, in citation order."},
+      {"id": "JG-ABS-1", "requirement": "Structured abstract of no more than 250 words."},
+      {"id": "JG-FIG-1", "requirement": "No more than 5 figures/tables."}
+    ]
+  },
+  "output_contract": {
+    "findings": "findings.json",
+    "checklist": "checklist.json",
+    "evidence": "evidence.json",
+    "boundaries": "boundaries.json",
+    "report": "audit_report.md"
+  },
+  "materials": [
+    {"role": "manuscript", "path": "manuscript.md"}
+  ]
+}

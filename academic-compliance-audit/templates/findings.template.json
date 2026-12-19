@@ -1,0 +1,49 @@
+{
+  "case_id": "<CASE_ID>",
+  "scope": "<审了什么文档、哪些检查面、范围与限制>",
+  "facets": [
+    {"id": "academic_integrity", "label": "学术诚信", "status": "checked_no_issue", "finding_ids": [], "notes": "<查了什么>"},
+    {"id": "citation", "label": "引用规范", "status": "checked_with_findings", "finding_ids": ["F01"], "notes": ""},
+    {"id": "privacy_data", "label": "隐私与数据合规", "status": "checked_no_issue", "finding_ids": [], "notes": ""},
+    {"id": "copyright", "label": "版权与许可", "status": "partially_checked", "finding_ids": [], "notes": "<为什么部分>"},
+    {"id": "ethics", "label": "伦理审查", "status": "checked_no_issue", "finding_ids": [], "notes": ""},
+    {"id": "submission", "label": "投稿要求", "status": "checked_no_issue", "finding_ids": [], "notes": ""}
+  ],
+  "findings": [
+    {
+      "id": "F01",
+      "facet": "citation",
+      "type": "norm_violation|factual_error|evidence_insufficient|suggestion|pending_review",
+      "severity": "critical|major|minor|info",
+      "title": "<一句话问题>",
+      "location": {"doc": "D1", "section": "<节/页>", "quote": "<稿件逐字引文>"},
+      "supporting_evidence": [
+        {"id": "E1", "quote": "<另一处逐字引文>"},
+        {"id": "E2", "not_reported": true, "search_terms": ["<具体词 1>", "<具体词 2>"]}
+      ],
+      "basis": {"kind": "input_guideline|manuscript_internal|general_norm|external_unverified",
+                "ref": "<JG-* / NORM-* / 比较对象>", "source": "<指南来源位置（input_guideline 必填）>",
+                "explanation": "<依据说明>"},
+      "why": "<为什么是问题/影响>",
+      "revision": "<具体可执行修改建议>",
+      "verification": "verified|needs_external_check|unverifiable",
+      "confidence": "high|medium|low",
+      "rule_candidate_id": "RC-001"
+    }
+  ],
+  "checklist": [
+    {"id": "CHK-01", "facet": "academic_integrity", "item": "<检查项>", "result": "issue|no_issue|unverifiable|not_applicable|not_checked",
+     "finding_ids": [], "note": ""}
+  ],
+  "pending_review": [
+    {"id": "P1", "facet": "copyright", "reason": "<为什么无法核验>", "needed": "<还需要什么>", "finding_id": "F01"}
+  ],
+  "not_checked": [
+    {"facet": "copyright", "item": "<项目>", "reason": "<原因>", "rule_candidate_id": "RC-002"}
+  ],
+  "rule_dispositions": [
+    {"candidate_id": "RC-001", "disposition": "finding", "finding_id": "F01"},
+    {"candidate_id": "RC-002", "disposition": "no_issue", "reason": "<为什么不是问题>"}
+  ],
+  "limits": ["<离线无法核验项、材料范围、未做检查>"]
+}

@@ -1,0 +1,445 @@
+{
+  "generated_at": "2026-12-19T00:02:17Z",
+  "case_id": "SELF-AUDIT-01",
+  "status": "partial",
+  "facets": [
+    {
+      "id": "academic_integrity",
+      "label": "学术诚信",
+      "status": "checked_with_findings",
+      "finding_ids": [
+        "F04",
+        "F11"
+      ],
+      "notes": "COI 缺失；资助未披露（建议）"
+    },
+    {
+      "id": "citation",
+      "label": "引用规范",
+      "status": "checked_with_findings",
+      "finding_ids": [
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "notes": "正文—文献对应、未引用条目；外部元数据待核验（F14）"
+    },
+    {
+      "id": "privacy_data",
+      "label": "隐私与数据合规",
+      "status": "checked_with_findings",
+      "finding_ids": [
+        "F10"
+      ],
+      "notes": "无患者标识符；数据可用性声明缺失"
+    },
+    {
+      "id": "copyright",
+      "label": "版权与许可",
+      "status": "partially_checked",
+      "finding_ids": [],
+      "notes": "Figure 1 来源/许可无法仅凭文本确认，见 F13/P1 与 not_checked"
+    },
+    {
+      "id": "ethics",
+      "label": "伦理审查",
+      "status": "checked_with_findings",
+      "finding_ids": [
+        "F02",
+        "F03",
+        "F05"
+      ],
+      "notes": "伦理批准、知情同意、试验注册均缺失"
+    },
+    {
+      "id": "submission",
+      "label": "投稿要求",
+      "status": "checked_with_findings",
+      "finding_ids": [
+        "F10"
+      ],
+      "notes": "目标期刊 v3.2 强制声明类条目映射；字数/图数/编号风格通过"
+    },
+    {
+      "id": "facts",
+      "label": "事实一致性",
+      "status": "checked_with_findings",
+      "finding_ids": [
+        "F01"
+      ],
+      "notes": "摘要与方法样本量矛盾；过度表述（建议）"
+    },
+    {
+      "id": "statistics",
+      "label": "统计报告",
+      "status": "checked_with_findings",
+      "finding_ids": [
+        "F09"
+      ],
+      "notes": "主要比较缺效应量与置信区间"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "CHK-01",
+      "facet": "academic_integrity",
+      "item": "利益冲突声明是否齐全",
+      "result": "issue",
+      "finding_ids": [
+        "F04"
+      ],
+      "note": ""
+    },
+    {
+      "id": "CHK-02",
+      "facet": "academic_integrity",
+      "item": "重复文本/重复发表迹象",
+      "result": "no_issue",
+      "finding_ids": [],
+      "note": "rule_checks 未检出 ≥150 字符的重复段落；外部查重与图像重复不在文本审查范围"
+    },
+    {
+      "id": "CHK-03",
+      "facet": "academic_integrity",
+      "item": "资助来源披露",
+      "result": "no_issue",
+      "finding_ids": [],
+      "note": "作为建议 F11 列出；投稿指南 v3.2 未强制"
+    },
+    {
+      "id": "CHK-04",
+      "facet": "citation",
+      "item": "正文引用与参考文献表一一对应",
+      "result": "issue",
+      "finding_ids": [
+        "F06"
+      ],
+      "note": "[5] 无对应条目"
+    },
+    {
+      "id": "CHK-05",
+      "facet": "citation",
+      "item": "参考文献条目均被正文引用",
+      "result": "issue",
+      "finding_ids": [
+        "F07",
+        "F08"
+      ],
+      "note": "[3][4] 未被引用"
+    },
+    {
+      "id": "CHK-06",
+      "facet": "citation",
+      "item": "外部 DOI/元数据核验",
+      "result": "unverifiable",
+      "finding_ids": [],
+      "note": "离线无法解析 DOI；见 F14 与 P2"
+    },
+    {
+      "id": "CHK-07",
+      "facet": "privacy_data",
+      "item": "参与者可识别信息",
+      "result": "no_issue",
+      "finding_ids": [],
+      "note": "仅发现通讯作者邮箱；无患者标识符；PII 候选已判 no_issue"
+    },
+    {
+      "id": "CHK-08",
+      "facet": "privacy_data",
+      "item": "数据可用性声明",
+      "result": "issue",
+      "finding_ids": [
+        "F10"
+      ],
+      "note": ""
+    },
+    {
+      "id": "CHK-09",
+      "facet": "copyright",
+      "item": "图表来源与许可标注",
+      "result": "unverifiable",
+      "finding_ids": [],
+      "note": "Figure 1 是否原创未知；见 F13 与 P1"
+    },
+    {
+      "id": "CHK-10",
+      "facet": "ethics",
+      "item": "伦理批准声明",
+      "result": "issue",
+      "finding_ids": [
+        "F02"
+      ],
+      "note": ""
+    },
+    {
+      "id": "CHK-11",
+      "facet": "ethics",
+      "item": "知情同意声明",
+      "result": "issue",
+      "finding_ids": [
+        "F03"
+      ],
+      "note": ""
+    },
+    {
+      "id": "CHK-12",
+      "facet": "ethics",
+      "item": "临床试验注册",
+      "result": "issue",
+      "finding_ids": [
+        "F05"
+      ],
+      "note": ""
+    },
+    {
+      "id": "CHK-13",
+      "facet": "submission",
+      "item": "指南强制声明类条目（伦理/COI/数据）",
+      "result": "issue",
+      "finding_ids": [
+        "F02",
+        "F04",
+        "F10"
+      ],
+      "note": "对应 JG-ETH-1/JG-COI-1/JG-DATA-1"
+    },
+    {
+      "id": "CHK-14",
+      "facet": "submission",
+      "item": "摘要字数 ≤250",
+      "result": "no_issue",
+      "finding_ids": [],
+      "note": "摘要约 65 词（程序统计，JG-ABS-1）"
+    },
+    {
+      "id": "CHK-15",
+      "facet": "submission",
+      "item": "图表数量 ≤5",
+      "result": "no_issue",
+      "finding_ids": [],
+      "note": "仅检测到 1 个 Figure 标题（JG-FIG-1）"
+    },
+    {
+      "id": "CHK-16",
+      "facet": "submission",
+      "item": "参考文献编号格式（Vancouver）",
+      "result": "no_issue",
+      "finding_ids": [],
+      "note": "方括号编号风格符合 JG-REF-1；编号缺失在 F06 报告"
+    },
+    {
+      "id": "CHK-17",
+      "facet": "facts",
+      "item": "摘要与方法样本量一致",
+      "result": "issue",
+      "finding_ids": [
+        "F01"
+      ],
+      "note": ""
+    },
+    {
+      "id": "CHK-18",
+      "facet": "statistics",
+      "item": "效应量与不确定性报告",
+      "result": "issue",
+      "finding_ids": [
+        "F09"
+      ],
+      "note": ""
+    },
+    {
+      "id": "CHK-19",
+      "facet": "methods",
+      "item": "报告规范（CONSORT）条目",
+      "result": "no_issue",
+      "finding_ids": [],
+      "note": "投稿指南未要求正文声明报告规范；不构成投稿违规"
+    }
+  ],
+  "pending_review": [
+    {
+      "id": "P1",
+      "facet": "copyright",
+      "reason": "Figure 1 来源/许可未知（可能为作者原创）",
+      "needed": "作者确认是否原创；若为第三方素材，提供来源与许可（如 CC BY）",
+      "finding_id": "F13",
+      "rule_candidate_id": "RC-014"
+    },
+    {
+      "id": "P2",
+      "facet": "citation",
+      "reason": "离线无法解析 DOI，不能确认 [1] 元数据一致",
+      "needed": "联网解析 doi:10.5555/synthetic.ref.0001 并核对作者/题名/期刊/年卷页",
+      "finding_id": "F14",
+      "rule_candidate_id": ""
+    }
+  ],
+  "not_checked": [
+    {
+      "facet": "copyright",
+      "item": "Figure 1 是否第三方素材及其许可范围",
+      "reason": "输入未说明图片来源；需作者确认或提供许可信息",
+      "rule_candidate_id": "RC-014"
+    }
+  ],
+  "rule_candidate_counts": {
+    "MISSING-ETHICS": 1,
+    "MISSING-CONSENT": 1,
+    "MISSING-REGISTRATION": 1,
+    "MISSING-COI": 1,
+    "MISSING-FUNDING": 1,
+    "MISSING-DATA-AVAILABILITY": 1,
+    "MISSING-AUTHOR-CONTRIB": 1,
+    "MISSING-REPORTING-GUIDELINE": 1,
+    "CITATION-WITHOUT-REFERENCE": 1,
+    "REFERENCE-NEVER-CITED": 2,
+    "REFERENCE-METADATA-NEEDS-EXTERNAL-CHECK": 1,
+    "SAMPLE-SIZE-INCONSISTENT": 1,
+    "FIGURE-ATTRIBUTION-CHECK": 1,
+    "PII-EMAIL-CHECK": 1,
+    "OVERCLAIM-LANGUAGE": 1
+  },
+  "rule_dispositions": [
+    {
+      "candidate_id": "RC-001",
+      "disposition": "finding",
+      "finding_id": "F02",
+      "reason": ""
+    },
+    {
+      "candidate_id": "RC-002",
+      "disposition": "finding",
+      "finding_id": "F03",
+      "reason": ""
+    },
+    {
+      "candidate_id": "RC-003",
+      "disposition": "finding",
+      "finding_id": "F05",
+      "reason": ""
+    },
+    {
+      "candidate_id": "RC-004",
+      "disposition": "finding",
+      "finding_id": "F04",
+      "reason": ""
+    },
+    {
+      "candidate_id": "RC-005",
+      "disposition": "finding",
+      "finding_id": "F11",
+      "reason": ""
+    },
+    {
+      "candidate_id": "RC-006",
+      "disposition": "finding",
+      "finding_id": "F10",
+      "reason": ""
+    },
+    {
+      "candidate_id": "RC-007",
+      "disposition": "no_issue",
+      "finding_id": "",
+      "reason": "目标期刊投稿指南 v3.2 未要求作者贡献声明；不构成投稿违规，仅可选建议"
+    },
+    {
+      "candidate_id": "RC-008",
+      "disposition": "no_issue",
+      "finding_id": "",
+      "reason": "投稿指南未要求在正文写明报告规范名称；CONSORT 条目属于另行核查，不作为稿件问题"
+    },
+    {
+      "candidate_id": "RC-009",
+      "disposition": "finding",
+      "finding_id": "F06",
+      "reason": ""
+    },
+    {
+      "candidate_id": "RC-010",
+      "disposition": "finding",
+      "finding_id": "F07",
+      "reason": ""
+    },
+    {
+      "candidate_id": "RC-011",
+      "disposition": "finding",
+      "finding_id": "F08",
+      "reason": ""
+    },
+    {
+      "candidate_id": "RC-012",
+      "disposition": "finding",
+      "finding_id": "F14",
+      "reason": ""
+    },
+    {
+      "candidate_id": "RC-013",
+      "disposition": "finding",
+      "finding_id": "F01",
+      "reason": ""
+    },
+    {
+      "candidate_id": "RC-014",
+      "disposition": "finding",
+      "finding_id": "F13",
+      "reason": ""
+    },
+    {
+      "candidate_id": "RC-015",
+      "disposition": "no_issue",
+      "finding_id": "",
+      "reason": "通讯作者邮箱属于正常出版信息；未发现患者/参与者可识别信息，不构成隐私问题"
+    },
+    {
+      "candidate_id": "RC-016",
+      "disposition": "finding",
+      "finding_id": "F12",
+      "reason": ""
+    }
+  ],
+  "summary": {
+    "generated_at": "2026-12-19T00:02:17Z",
+    "case_id": "SELF-AUDIT-01",
+    "n_findings": 14,
+    "by_severity": {
+      "major": 5,
+      "minor": 4,
+      "info": 5
+    },
+    "by_type": {
+      "factual_error": 1,
+      "norm_violation": 6,
+      "suggestion": 4,
+      "evidence_insufficient": 1,
+      "pending_review": 2
+    },
+    "by_facet": {
+      "facts": 2,
+      "ethics": 3,
+      "academic_integrity": 2,
+      "citation": 4,
+      "statistics": 1,
+      "privacy_data": 1,
+      "copyright": 1
+    },
+    "n_pending": 2,
+    "n_not_checked": 1,
+    "n_rule_candidates": 16,
+    "n_rule_dispositions": 16,
+    "n_facets": 8,
+    "n_checklist_items": 19,
+    "review_scope": "Synthetic manuscript (D1) checked against the synthetic journal guideline v3.2 and the six compliance facets plus facts/statistics; no external DOI/reference verification or image-data checks possible offline.",
+    "limits": [
+      "仅依据 case 内 manuscript.md 与合成投稿指南 v3.2 审查；未联网核验 DOI/文献元数据，未做图像重复/原始数据分析。",
+      "合成自检示例，非正式案例结果。"
+    ],
+    "focus_facets_from_input": [
+      "academic_integrity",
+      "citation",
+      "privacy_data",
+      "copyright",
+      "ethics",
+      "submission"
+    ]
+  }
+}
